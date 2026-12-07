@@ -109,7 +109,7 @@ posts:
 
   # ---------------------------------------------------------------- Dec 2026
   - id: P02
-    status: planned
+    status: drafted
     series: money-basics
     draft_date: 2026-11-24
     publish_date: 2026-12-01
@@ -150,7 +150,8 @@ posts:
       - Nên tiết kiệm trước hay chi tiêu trước?
     words: 1600
     needs_author_input: false
-    files: []
+    files:
+      - _posts/2026-12-01-luong-15-trieu-chi-tieu-the-nao.md
 
   - id: P03
     status: planned
