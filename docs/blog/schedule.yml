@@ -154,7 +154,7 @@ posts:
       - _posts/2026-12-01-luong-15-trieu-chi-tieu-the-nao.md
 
   - id: P03
-    status: planned
+    status: drafted
     series: cashless
     draft_date: 2026-12-01
     publish_date: 2026-12-08
@@ -203,7 +203,9 @@ posts:
       - Có cần liên kết tài khoản ngân hàng với app không?
     words: 1400
     needs_author_input: false
-    files: []
+    files:
+      - _posts/2026-12-08-thanh-toan-qr-lam-sao-biet-da-tieu-bao-nhieu.md
+      - _posts/2026-12-08-tracking-spending-when-you-pay-by-qr.md
 
   - id: P04
     status: planned
