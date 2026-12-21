@@ -255,7 +255,7 @@ posts:
     files: []
 
   - id: P05
-    status: planned
+    status: drafted
     series: money-basics
     seasonal: true
     draft_date: 2026-12-15
@@ -295,7 +295,8 @@ posts:
       - Làm sao để không "cháy túi" sau Tết?
     words: 1500
     needs_author_input: false
-    files: []
+    files:
+      - _posts/2026-12-22-lap-ngan-sach-tet.md
 
   - id: P06
     status: planned
