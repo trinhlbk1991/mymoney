@@ -52,7 +52,7 @@ posts:
 
   # ---------------------------------------------------------------- Nov 2026
   - id: P01
-    status: drafted
+    status: published
     series: money-basics
     draft_date: 2026-11-17
     publish_date: 2026-11-24
@@ -109,7 +109,7 @@ posts:
 
   # ---------------------------------------------------------------- Dec 2026
   - id: P02
-    status: drafted
+    status: published
     series: money-basics
     draft_date: 2026-11-24
     publish_date: 2026-12-01
@@ -206,7 +206,8 @@ posts:
     files: []
 
   - id: P04
-    status: planned
+    status: blocked
+    blocked_note: missed season (publish_date 2026-12-15 passed before the post was drafted; README §5)
     series: money-basics
     seasonal: true
     draft_date: 2026-12-08
