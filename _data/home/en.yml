@@ -4,7 +4,7 @@
 
 lang: en
 locale: en_US
-last_modified: 2026-11-16 # bump when the home page copy changes; feeds the sitemap
+last_modified: 2026-12-22 # bump when the home page copy changes; feeds the sitemap
 url: /
 # <title>. Leads with the words people search for.
 seo_title: "myMoney: AI Expense Tracker That Logs Payments for You"
@@ -28,10 +28,10 @@ store:
   play_small: Get it on
 
 hero:
-  h1: Pay as usual. It's already written down.
+  h1: The expense tracker that writes itself down.
   sub: >-
-    myMoney is an automatic expense tracker for iPhone and Android. It reads
-    the payment notifications your bank already sends and records each
+    myMoney Finance is an automatic expense tracker for iPhone and Android. It
+    reads the payment notifications your bank already sends and records each
     transaction for you, with no bank login and no typing.
   note: Free to download · No bank login · Paid version bought once
   picker_label: Features

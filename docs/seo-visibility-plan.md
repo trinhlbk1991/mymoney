@@ -13,6 +13,7 @@ Site: https://mymoney.icedtealabs.com · Prepared 2026-11-16
 - Structured data: Organization, WebSite, MobileApplication (with both offers), FAQPage, plus BreadcrumbList and Article/HowTo/FAQPage on content pages.
 - 14 new pages (EN + VI): auto-capture, privacy, pricing, guides index, iPhone setup, Android setup, safe-to-spend budgeting.
 - Keyword-led hero subline, internal links from the home sections to the new pages, campaign tags on store buttons, changelog headings fixed (h1 → h2).
+- Fonts are self-hosted from `assets/fonts/` (2026-12-22).
 
 **Still to do (needs you, outside the repo):**
 
@@ -23,7 +24,6 @@ Site: https://mymoney.icedtealabs.com · Prepared 2026-11-16
 5. Wikidata item, Product Hunt, AlternativeTo and other profiles; then add their URLs to `org_same_as`.
 6. Community posts, listicle outreach, launches (sections 4–5).
 7. Comparison pages (section 3.3) and a "which Vietnamese banks work" page: these need checked facts about competitors and real tested banks, so they were left for you.
-8. Self-host the fonts (Phase 1, item 8).
 
 ---
 

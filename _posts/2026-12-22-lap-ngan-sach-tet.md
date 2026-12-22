@@ -14,6 +14,8 @@ last_modified: 2026-12-22
 permalink: /vi/blog/lap-ngan-sach-tet/
 series: money-basics
 tags: [ngân sách Tết, Tết 2027, lì xì, chi tiêu Tết]
+image: /assets/blog/lap-ngan-sach-tet.jpg
+image_alt: "Lập ngân sách Tết 2027, bên cạnh màn hình ngân sách của myMoney"
 related:
   - [/vi/huong-dan/ngan-sach-moi-ngay/, "Chi tiêu theo mức mỗi ngày: cách giữ ngân sách tháng không vỡ"]
   - [/vi/blog/cach-quan-ly-chi-tieu-ca-nhan/, "Cách quản lý chi tiêu cá nhân: hướng dẫn đầy đủ từ con số 0"]

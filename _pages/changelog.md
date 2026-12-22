@@ -5,8 +5,21 @@ eyebrow: Release notes
 description: Every myMoney release, newest first — from AI auto-capture in 7.0 back to the first beta.
 prose_variant: changelog
 include_in_header: true
-last_modified: 2026-10-30
+last_modified: 2026-12-22
 ---
+
+## VERSION 7.1.0
+**A smarter budget.**
+
+See what’s left for today, what a typical day costs, and where the month ends at this pace.
+
+- The daily amount already sets aside recurring bills still to come
+- Categories are grouped into needs attention, on track and no cap, with a suggested cap for the uncapped
+- Cover an overspent category from one that has room
+- The report leads with where the money went and compares every range with the one before
+- New Transfer tab when adding a transaction
+- One shared date range for the dashboard and report
+- Category keywords for auto-capture
 
 ## VERSION 7.0.0
 **Pay as usual. It’s already written down.**

@@ -2,6 +2,7 @@
 <!--
   The link preview (og:image) for every page. Render it to
   assets/social-card.jpg with tool/render-social-card.sh after changing it.
+  With ?title=&sub=&shot= it becomes a blog post's card (see that script).
 -->
 <html lang="en">
 <head>
@@ -67,6 +68,7 @@
   .txn .t { flex: 1; } .txn .t b { display: block; font-size: 19px; font-weight: 800; } .txn .t span { font-size: 15px; font-weight: 600; color: oklch(0.55 0.02 155); }
   .txn .a { font-size: 20px; font-weight: 800; color: oklch(0.55 0.19 25); }
   .txn .saved { position: absolute; top: -14px; left: 18px; height: 26px; padding: 0 11px; border-radius: 999px; background: var(--ink); color: var(--accent); display: flex; align-items: center; font-family: "IBM Plex Mono", monospace; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .post h1 { font-size: 54px; line-height: 1.08; } .post .badge, .post .notif, .post .chips, .post .txn { display: none; } .post h1 { margin-top: 84px; }
 </style>
 </head>
 <body>
@@ -94,5 +96,14 @@
     <div class="t"><b>Coffee</b><span>Credit card · Corner Café</span></div>
     <div class="a">−$6.40</div>
   </div>
+  <script>
+    var q = new URLSearchParams(location.search);
+    if (q.get('title')) {
+      document.body.classList.add('post');
+      document.querySelector('h1').textContent = q.get('title');
+      document.querySelector('.copy p').textContent = q.get('sub');
+      document.querySelector('.phone img').src = '../assets/real/' + q.get('shot') + '.webp';
+    }
+  </script>
 </body>
 </html>

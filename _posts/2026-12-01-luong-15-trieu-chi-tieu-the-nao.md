@@ -11,7 +11,7 @@ lede: >-
   nên hãy chỉnh tỷ lệ cho đúng với bạn rồi nhích dần về 50/30/20 khi thu nhập
   tăng.
 date: 2026-12-01
-last_modified: 2026-12-01
+last_modified: 2026-12-22
 permalink: /vi/blog/luong-15-trieu-chi-tieu-the-nao/
 series: money-basics
 tags: [quy tắc 50/30/20, chia lương, ngân sách tháng]
@@ -125,5 +125,6 @@ Chia xong mới là một nửa. Để giữ được:
 2. **Theo dõi theo nhóm.** Không cần ghi chi tiết đến từng nghìn: chỉ cần biết nhóm nhu cầu và mong muốn đã dùng bao nhiêu. myMoney cho phép đặt ngân sách theo danh mục, nên bạn có thể đặt hai nhóm này thành ngân sách và xem nhóm nào đang vượt ([xem bảng giá](/vi/bang-gia/) để biết gói miễn phí và Bánh Xèo khác nhau thế nào).
 3. **Xem lại cuối tháng.** 10–15 phút để xem nhóm nào vượt, rồi chỉnh tỷ lệ cho tháng sau nếu cần.
 4. **Chỉnh dần, không chỉnh mạnh.** Mỗi lần chỉ nhích vài phần trăm.
+5. **Tính riêng tháng Tết.** Tháng này khó giữ đúng tỷ lệ, nên hãy [lập ngân sách Tết](/vi/blog/lap-ngan-sach-tet/) riêng thay vì cố ép vào 50/30/20.
 
 Tỷ lệ tốt nhất là tỷ lệ bạn giữ được. Hãy bắt đầu từ số của chính bạn, dù chưa đẹp, rồi cải thiện từng tháng.

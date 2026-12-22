@@ -6,11 +6,13 @@ description: Download myMoney on the App Store or Google Play.
 sitemap: false
 ---
 <p>Pick your store. On a phone, this page opens the right one for you.</p>
-{% include store-buttons.html %}
+{% include store-buttons.html src='get' %}
 <script>
 (function () {
+	// Follow the buttons' own links, so QR scans keep their campaign tags.
+	var go = function (host) { location.replace(document.querySelector('.storeRow a[href*="' + host + '"]').href); };
 	var ua = navigator.userAgent;
-	if (/iPhone|iPad|iPod/.test(ua)) location.replace({{ site.appstore_link | jsonify }});
-	else if (/Android/.test(ua)) location.replace({{ site.playstore_link | jsonify }});
+	if (/iPhone|iPad|iPod/.test(ua)) go('apps.apple.com');
+	else if (/Android/.test(ua)) go('play.google.com');
 })();
 </script>

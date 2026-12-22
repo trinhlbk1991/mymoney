@@ -55,12 +55,12 @@ faq:
 1. **Install myMoney and turn on auto-capture.** In the app, open auto-capture. It walks you through these same steps with screenshots, so you can follow along there.
 2. **Create a notification automation.** Open **Shortcuts**, tap **Automation**, create a new automation, and choose **Notification**. The trigger reads *When I receive a notification from…*
 
-   ![The Shortcuts trigger: When I receive a notification from an app](/assets/guide/step_5.webp)
+   ![The Shortcuts trigger: When I receive a notification from an app](/assets/guide/step_5.webp){: width="804" height="328"}
 
 3. **Pick your bank and e-wallet apps.** Tap the app next to *from* and add each bank and e-wallet app you pay with. Set the automation to **run immediately**, so it doesn't ask you each time.
 4. **Add the Capture Notification action.** Search for **myMoney** in the actions list, add **Capture Notification**, and set its input to the **Notification** that triggered the automation.
 
-   ![The myMoney Capture Notification action, with the Notification as input](/assets/guide/step_7.webp)
+   ![The myMoney Capture Notification action, with the Notification as input](/assets/guide/step_7.webp){: width="804" height="270"}
 
 5. **Make a payment and check To review.** Pay as usual. The payment shows up in **To review** with the amount, merchant, category and wallet filled in. Confirm it with one tap, or turn off review to let captures save on their own.
 

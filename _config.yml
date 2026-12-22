@@ -6,7 +6,7 @@ url: "https://mymoney.icedtealabs.com"
 # Vietnamese, live in _data/home/en.yml and _data/home/vi.yml.
 
 # App Info
-app_version: 7.0.0
+app_version: 7.1.0
 ios_app_id: 6475389461
 
 # Country-neutral store links: Apple and Google send each visitor to their own
@@ -133,3 +133,12 @@ markdown: kramdown
 # Blog posts live in _posts/ with explicit permalinks. Posts dated in the future
 # are not built (Jekyll default), so merging a post early does not publish it.
 future: false
+
+# Every post is an Article in the structured data, even if its front matter
+# forgets to say so.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      schema: article

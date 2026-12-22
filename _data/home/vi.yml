@@ -2,7 +2,7 @@
 
 lang: vi
 locale: vi_VN
-last_modified: 2026-11-16 # bump when the home page copy changes; feeds the sitemap
+last_modified: 2026-12-22 # bump when the home page copy changes; feeds the sitemap
 url: /vi/
 seo_title: "myMoney: App quản lý chi tiêu tự ghi giao dịch bằng AI"
 description: >-
@@ -26,8 +26,8 @@ store:
 hero:
   h1: Tự ghi chi tiêu từ thông báo ngân hàng.
   sub: >-
-    myMoney là app quản lý chi tiêu tự động cho iPhone và Android. Ứng dụng
-    đọc thông báo thanh toán mà ngân hàng gửi về và tự ghi lại từng giao dịch,
+    myMoney Finance là app quản lý chi tiêu tự động cho iPhone và Android. Ứng
+    dụng đọc thông báo thanh toán mà ngân hàng gửi về và tự ghi lại từng giao dịch,
     không cần đăng nhập ngân hàng, không cần gõ.
   note: Tải miễn phí · Không cần đăng nhập ngân hàng · Bản trả phí mua một lần
   picker_label: Tính năng
