@@ -52,7 +52,7 @@ posts:
 
   # ---------------------------------------------------------------- Nov 2026
   - id: P01
-    status: drafted
+    status: published
     series: money-basics
     draft_date: 2026-11-17
     publish_date: 2026-11-24
@@ -109,7 +109,7 @@ posts:
 
   # ---------------------------------------------------------------- Dec 2026
   - id: P02
-    status: drafted
+    status: published
     series: money-basics
     draft_date: 2026-11-24
     publish_date: 2026-12-01
