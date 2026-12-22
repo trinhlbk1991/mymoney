@@ -208,7 +208,7 @@ posts:
       - _posts/2026-12-08-tracking-spending-when-you-pay-by-qr.md
 
   - id: P04
-    status: planned
+    status: drafted
     series: money-basics
     seasonal: true
     draft_date: 2026-12-08
@@ -254,7 +254,9 @@ posts:
       - Nên đặt bao nhiêu mục tiêu tài chính cho năm mới?
     words: 1400
     needs_author_input: false
-    files: []
+    files:
+      - _posts/2026-12-15-tong-ket-tai-chinh-cuoi-nam.md
+      - _posts/2026-12-15-year-end-money-review.md
 
   - id: P05
     status: planned
