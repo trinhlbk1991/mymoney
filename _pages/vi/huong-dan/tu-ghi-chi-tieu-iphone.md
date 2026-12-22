@@ -54,12 +54,12 @@ faq:
 1. **Cài myMoney và bật Tự ghi.** Trong ứng dụng, mở phần Tự ghi. Ứng dụng hướng dẫn đúng các bước dưới đây kèm ảnh, bạn có thể làm theo ngay ở đó.
 2. **Tạo lệnh tự động theo thông báo.** Mở **Phím tắt**, chọn **Tự động hóa**, tạo lệnh tự động mới và chọn **Thông báo**. Trình kích hoạt có dạng *Khi tôi nhận được thông báo từ…*
 
-   ![Trình kích hoạt trong Phím tắt: Khi nhận được thông báo từ một app](/assets/guide/step_5.webp)
+   ![Trình kích hoạt trong Phím tắt: Khi nhận được thông báo từ một app](/assets/guide/step_5.webp){: width="804" height="328"}
 
 3. **Chọn app ngân hàng và ví điện tử.** Chạm vào tên app bên cạnh *từ* và thêm từng app ngân hàng, ví điện tử bạn dùng. Đặt lệnh tự động **chạy ngay** để không phải xác nhận mỗi lần.
 4. **Thêm tác vụ Capture Notification.** Tìm **myMoney** trong danh sách tác vụ, thêm **Capture Notification** và chọn đầu vào là **Thông báo** đã kích hoạt lệnh.
 
-   ![Tác vụ Capture Notification của myMoney, đầu vào là Thông báo](/assets/guide/step_7.webp)
+   ![Tác vụ Capture Notification của myMoney, đầu vào là Thông báo](/assets/guide/step_7.webp){: width="804" height="270"}
 
 5. **Thanh toán và kiểm tra mục Cần xem lại.** Thanh toán như mọi khi. Khoản chi hiện trong **Cần xem lại** với số tiền, nơi chi, danh mục và ví đã điền sẵn. Xác nhận bằng một chạm, hoặc tắt chế độ duyệt để ứng dụng tự lưu.
 

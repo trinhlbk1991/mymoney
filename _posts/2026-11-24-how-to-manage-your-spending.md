@@ -15,6 +15,8 @@ permalink: /blog/how-to-manage-your-spending/
 alt: /vi/blog/cach-quan-ly-chi-tieu-ca-nhan/
 series: money-basics
 tags: [spending, monthly budget, expense tracking]
+image: /assets/blog/how-to-manage-your-spending.jpg
+image_alt: "How to manage your spending, beside the myMoney budget screen"
 related:
   - [/guides/safe-to-spend-budget/, "The safe-to-spend method: make a monthly budget last"]
   - [/auto-capture/, "Automatic expense tracking from bank notifications"]

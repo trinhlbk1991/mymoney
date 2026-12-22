@@ -99,6 +99,7 @@ alt: /vi/blog/<other slug>/        # only if the entry has both languages
 series: <series id>
 tags: [<tags>]
 image: /assets/blog/<slug>.jpg     # optional: leave out unless a real image was made
+image_alt: "<what the image shows>"  # with image only
 related:
   - [/url/, Title]                 # from internal_links
 faq:
@@ -192,6 +193,10 @@ example, a diagram), save it at 1200×630 as `assets/blog/<slug>.jpg` (also
 used as the link preview) and inline images as WebP under `assets/blog/`. Every
 image needs real `alt` text. No stock photos, no AI-generated photos of people,
 no screenshots of other companies' apps.
+
+For a share image with the title beside an app screen, run
+`tool/render-social-card.sh <slug> "<title>" "<subtitle>" <screenshot>`, then
+set `image` and `image_alt` in the front matter.
 
 ---
 

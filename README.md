@@ -55,12 +55,15 @@ closing section points there.
   translation. `robots.txt` allows every crawler and names the AI ones.
 - `llms.txt` is a plain summary of the app for AI assistants. Keep its facts in
   step with the app.
-- Store buttons carry campaign tags: Google Play `utm_` referrers now, App Store
-  `ct=` tokens once `appstore_provider_token` is set in `_config.yml`.
+- Store buttons carry the campaign `web-<lang>-<place>` (such as `web-vi-hero` or
+  `web-en-blog`, cut at Apple's 30 characters): `utm_campaign` on Google Play,
+  `ct` on the App Store with the `appstore_provider_token` from `_config.yml`. The
+  QR code's `/get/` page keeps the tag when it redirects.
 - `_redirects` sends the removed `/habita/` pages home.
 - The plan behind all this is in `docs/seo-visibility-plan.md` (not published).
 
-Every page shares `assets/social-card.jpg` (1200×630) as its `og:image`. It is
+Pages use `assets/social-card.jpg` (1200×630) as their `og:image` unless they set
+`image` and `image_alt`; the same script renders a blog post's own card. It is
 rendered from `tool/social-card.html`; after editing that file run
 `tool/render-social-card.sh` (needs Google Chrome).
 

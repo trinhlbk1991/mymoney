@@ -452,7 +452,7 @@ a.brand:hover .brandName { color: var(--ink); }
 .prose li::marker { color: var(--ink-4); }
 .prose strong { font-weight: 800; color: var(--ink); }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
-.prose img { border-radius: 18px; box-shadow: 0 14px 30px -18px oklch(0.30 0.02 155 / 0.45); margin: 6px 0 20px; }
+.prose img { height: auto; border-radius: 18px; box-shadow: 0 14px 30px -18px oklch(0.30 0.02 155 / 0.45); margin: 6px 0 20px; }
 
 .prose code {
   font-family: var(--mono);

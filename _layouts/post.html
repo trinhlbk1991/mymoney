@@ -48,6 +48,22 @@
 				{%- for r in page.related %}<li><a href="{{ r[0] }}">{{ r[1] }}</a></li>{% endfor %}
 			</ul>
 			{%- endif %}
+			{%- comment -%} The 3 newest posts in this language that aren't already linked under "related", so new posts get links from old ones. {%- endcomment -%}
+			{%- assign related_urls = page.related | join: '|' -%}
+			{%- assign same_lang = site.posts | where: 'lang', lang -%}
+			{%- assign shown = 0 -%}
+			{%- capture more -%}
+			{%- for p in same_lang -%}
+			{%- if p.url == page.url or shown == 3 -%}{%- continue -%}{%- endif -%}
+			{%- if related_urls contains p.url -%}{%- continue -%}{%- endif -%}
+			<li><a href="{{ p.url }}">{{ p.title }}</a></li>
+			{%- assign shown = shown | plus: 1 -%}
+			{%- endfor -%}
+			{%- endcapture -%}
+			{%- if shown > 0 %}
+			<h2>{{ ui.more_posts }}</h2>
+			<ul>{{ more }}</ul>
+			{%- endif %}
 		</article>
 		<aside class="authorBox">
 			<img src="{{ site.app_icon | relative_url }}" width="48" height="48" alt="">

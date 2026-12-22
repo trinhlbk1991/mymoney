@@ -10,11 +10,13 @@ lede: >-
   trừ hóa đơn cố định, rồi chia phần còn lại thành mức chi mỗi ngày. Bạn không
   cần cắt giảm gì ngay từ đầu, chỉ cần nhìn thấy con số.
 date: 2026-11-24
-last_modified: 2026-11-24
+last_modified: 2026-12-22
 permalink: /vi/blog/cach-quan-ly-chi-tieu-ca-nhan/
 alt: /blog/how-to-manage-your-spending/
 series: money-basics
 tags: [quản lý chi tiêu, ngân sách tháng, ghi chép chi tiêu]
+image: /assets/blog/cach-quan-ly-chi-tieu-ca-nhan.jpg
+image_alt: "Cách quản lý chi tiêu cá nhân, bên cạnh màn hình ngân sách của myMoney"
 related:
   - [/vi/huong-dan/ngan-sach-moi-ngay/, "Chi tiêu theo mức mỗi ngày: cách giữ ngân sách tháng không vỡ"]
   - [/vi/tu-ghi-giao-dich/, "Tự động ghi chi tiêu từ thông báo ngân hàng"]
@@ -136,6 +138,8 @@ Cuối mỗi tháng, dành 15 phút, không cần hơn, để trả lời bốn 
 **Quên tiền mặt.** Những khoản trả bằng tiền mặt (chợ, quán nhỏ, tiền lì xì, tiền mừng) không để lại thông báo nên dễ bị bỏ sót. Ghi tay ngay khi trả, hoặc cuối ngày rút ra bao nhiêu thì ghi bấy nhiêu.
 
 **Không có quỹ dự phòng.** Khi xe hỏng hay bạn ốm, nếu không có khoản đệm, mọi chi phí đó sẽ đổ vào ngân sách tháng và làm hỏng cả hệ thống. Phần để dành ở Bước 2 nên có một phần dành cho việc này.
+
+**Quên những tháng chi nhiều.** Tháng Tết không giống tháng thường: vé xe, quà biếu, lì xì dồn vào cùng một lúc. Hãy [lập ngân sách Tết](/vi/blog/lap-ngan-sach-tet/) riêng, đừng để nó ăn vào ngân sách tháng.
 
 **Bắt đầu quá nhiều thứ cùng lúc.** Bạn không cần bảng tính phức tạp, mười danh mục và ba ví riêng ngay tháng đầu. Hãy làm Bước 1, ổn định rồi mới thêm.
 
