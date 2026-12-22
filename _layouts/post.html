@@ -29,7 +29,8 @@
 			<p class="pageMeta">
 				{{ ui.by }} <a href="{{ site.your_link }}" rel="author">{{ site.your_name }}</a>
 				· <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% if lang == 'vi' %}{{ page.date | date: '%d/%m/%Y' }}{% else %}{{ page.date | date: '%-d %B %Y' }}{% endif %}</time>
-				{%- if page.last_modified and page.last_modified != page.date %} · {{ ui.updated }} <time datetime="{{ page.last_modified | date: '%Y-%m-%d' }}">{% if lang == 'vi' %}{{ page.last_modified | date: '%d/%m/%Y' }}{% else %}{{ page.last_modified | date: '%-d %B %Y' }}{% endif %}</time>{% endif %}
+				{%- assign published = page.date | date: '%Y-%m-%d' %}{% assign updated = page.last_modified | date: '%Y-%m-%d' %}
+				{%- if page.last_modified and updated != published %} · {{ ui.updated }} <time datetime="{{ page.last_modified | date: '%Y-%m-%d' }}">{% if lang == 'vi' %}{{ page.last_modified | date: '%d/%m/%Y' }}{% else %}{{ page.last_modified | date: '%-d %B %Y' }}{% endif %}</time>{% endif %}
 				{%- if page.alt %} · <a href="{{ page.alt }}" hreflang="{% if lang == 'vi' %}en{% else %}vi{% endif %}">{{ ui.alt_label }}</a>{% endif %}
 			</p>
 		</div>

@@ -40,7 +40,7 @@ myMoney can turn notifications from your banking and payment apps into transacti
 **What leaves your phone.** For each notification read, myMoney sends the following to Google's Gemini AI, through Firebase AI Logic, so it can work out the amount, the direction, the currency and the category:
 
 *   the notification's title and text, exactly as the app posted it. Depending on your bank, this can include amounts, merchant or counterparty names, transfer messages, your account balance, and all or part of an account number;
-*   the name of the app that posted it (on iPhone, the name myMoney has for the Shortcuts automation, or the bank's name if it is in the notification);
+*   the name of the app that posted it (on iPhone, the notification's title, which is usually the bank's name);
 *   your category names and the currency of the wallet the transaction goes to.
 
 Google processes this to return the result and acts as a service provider. Trinh Le does not receive or store any of it, unless you choose to report a notification that was read wrong: the Report button prepares an email to Trinh Le with that notification's text and the app's log, and nothing is sent until you send the email.

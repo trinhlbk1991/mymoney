@@ -239,7 +239,7 @@ button { font: inherit; color: inherit; }
 .closePanel p { color: var(--ink-2); font-size: 18px; margin-top: 16px; }
 .qrRow { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 26px; }
 .qr { background: #fff; border-radius: 16px; padding: 10px; box-shadow: var(--shadow); }
-.qr #qrcode, .qr #qrcode img, .qr #qrcode canvas { width: 104px !important; height: 104px !important; }
+.qr img { width: 104px; height: 104px; }
 .qrRow span { font-size: 13.5px; font-weight: 700; color: var(--ink-2); max-width: 20ch; text-align: left; }
 .isMobile .qrRow { display: none; }
 @media (max-width: 760px) { .qrRow { display: none; } }

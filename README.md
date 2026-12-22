@@ -43,7 +43,7 @@ Write both languages and point their `alt`s at each other, then add the page to
 `llms.txt` and the footer links in `_data/`.
 
 `/get/` (`_pages/get.html`) sends phones to their store; the QR code in the
-closing section points there.
+closing section (`assets/qr-get.svg`) points there.
 
 ## Search and AI visibility
 

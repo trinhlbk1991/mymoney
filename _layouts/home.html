@@ -179,7 +179,7 @@
       <h2>{{ t.close.h2 }}</h2>
       <p>{{ t.close.p }}</p>
       {% include home-stores.html t=t src="footer" %}
-      <div class="qrRow" aria-hidden="true"><div class="qr"><div id="qrcode"></div></div><span>{{ t.close.qr }}</span></div>
+      <div class="qrRow" aria-hidden="true"><div class="qr"><img src="/assets/qr-get.svg" alt="" width="104" height="104" loading="lazy"></div><span>{{ t.close.qr }}</span></div>
     </div>
   </section>
 </main>
@@ -198,7 +198,6 @@
   </nav>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="{{ '/assets/js/home.js' | relative_url }}?v=2"></script>
 </body>
 </html>

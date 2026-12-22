@@ -12,7 +12,8 @@ sitemap: false
 	// Follow the buttons' own links, so QR scans keep their campaign tags.
 	var go = function (host) { location.replace(document.querySelector('.storeRow a[href*="' + host + '"]').href); };
 	var ua = navigator.userAgent;
-	if (/iPhone|iPad|iPod/.test(ua)) go('apps.apple.com');
+	// iPadOS Safari calls itself a Mac; only the iPad has a touch screen.
+	if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) go('apps.apple.com');
 	else if (/Android/.test(ua)) go('play.google.com');
 })();
 </script>

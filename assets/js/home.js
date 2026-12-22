@@ -1,9 +1,8 @@
 /* The home page's behaviour. All copy is rendered as HTML by _layouts/home.html
    from _data/home/<lang>.yml; this only adds the switcher timer and animation,
-   the workflow and accordion toggles, store order by device, the remembered
-   language and the QR code. Without JS the page still shows every word. */
+   the workflow and accordion toggles, store order by device and the remembered
+   language. Without JS the page still shows every word. */
 (function () {
-  var GET = 'https://mymoney.icedtealabs.com/get/';
   var $ = function (id) { return document.getElementById(id); };
   var lang = document.documentElement.lang === 'vi' ? 'vi' : 'en';
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -17,7 +16,7 @@
     var want = saved || ((navigator.language || '').indexOf('vi') === 0 ? 'vi' : null);
     if (want && want !== lang && !/[?&]lang=stay/.test(location.search)) {
       var target = document.querySelector('.lang a[data-lang="' + want + '"]');
-      if (target) { location.replace(target.href + location.hash); return; }
+      if (target) { location.replace(target.href + location.search + location.hash); return; }
     }
   } catch (e) {}
 
@@ -75,11 +74,15 @@
     $('prevFeat').addEventListener('click', function () { goFeat(featIdx - 1, -1); });
     $('nextFeat').addEventListener('click', function () { goFeat(featIdx + 1, 1); });
     /* pause the timer while someone is reading the card, the tab is hidden, or the hero is off screen */
-    var hero = document.querySelector('.heroPanel'), hovering = false, visible = true;
-    var syncPause = function () { hero.classList.toggle('paused', hovering || !visible || document.hidden); };
+    var hero = document.querySelector('.heroPanel'), hovering = false, focused = false, visible = true;
+    var syncPause = function () { hero.classList.toggle('paused', hovering || focused || !visible || document.hidden); };
     cards.concat([$('picks')]).forEach(function (el) {
       el.addEventListener('mouseenter', function () { hovering = true; syncPause(); });
       el.addEventListener('mouseleave', function () { hovering = false; syncPause(); });
+    });
+    cards.forEach(function (el) {
+      el.addEventListener('focusin', function () { focused = true; syncPause(); });
+      el.addEventListener('focusout', function () { focused = false; syncPause(); });
     });
     document.addEventListener('visibilitychange', syncPause);
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; syncPause(); }, { threshold: 0.3 }).observe(hero);
@@ -113,7 +116,9 @@
 
   /* ---------- store buttons, by device */
   var ua = navigator.userAgent;
-  var os = /iPhone|iPad|iPod/.test(ua) ? 'ios' : (/Android/.test(ua) ? 'android' : 'desktop');
+  /* iPadOS Safari calls itself a Mac; only the iPad has a touch screen */
+  var isIPad = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+  var os = isIPad || /iPhone|iPad|iPod/.test(ua) ? 'ios' : (/Android/.test(ua) ? 'android' : 'desktop');
   if (os !== 'desktop') document.documentElement.classList.add('isMobile');
   if (os === 'android') document.querySelectorAll('[data-stores]').forEach(function (el) {
     var play = el.querySelector('[data-os="android"]'); if (play) el.insertBefore(play, el.firstChild);
@@ -126,6 +131,4 @@
 
   var top = $('top');
   window.addEventListener('scroll', function () { top.classList.toggle('scrolled', window.scrollY > 8); }, { passive: true });
-  try { if (window.QRCode) new QRCode($('qrcode'), { text: GET, width: 104, height: 104, colorDark: '#0F2E22', colorLight: '#ffffff', correctLevel: QRCode.CorrectLevel.M }); } catch (e) {}
-  if (!window.QRCode) { var q = document.querySelector('.qrRow'); if (q) q.hidden = true; }
 })();
