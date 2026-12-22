@@ -3,7 +3,6 @@ layout: page
 title: Privacy Policy
 eyebrow: Last updated 22 December 2026
 description: How myMoney handles your data — what stays on your device, what third-party services see, and how to delete everything.
-include_in_header: false
 last_modified: 2026-12-22
 ---
 

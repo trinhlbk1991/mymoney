@@ -4,7 +4,6 @@ title: What's New
 eyebrow: Release notes
 description: Every myMoney release, newest first — from AI auto-capture in 7.0 back to the first beta.
 prose_variant: changelog
-include_in_header: true
 last_modified: 2026-12-22
 ---
 

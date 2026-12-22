@@ -33,14 +33,14 @@ crawlers (which mostly don't run JavaScript) can read it all.
 | `assets/js/home.js` | Behaviour only: switcher timer, accordions, store order on Android, remembered language |
 | `assets/css/home.css` | The home page styles |
 | `_pages/*.md`, `_pages/guides/`, `_pages/vi/` | Long-form pages, rendered by `_layouts/page.html` (front matter documented at the top of that file) |
-| `_data/ui.yml` | Header, footer and button strings for the long-form pages, per language |
+| `_data/ui.yml` | Header, footer and button strings for the long-form pages, and the home page's footer links, per language |
 | `_config.yml` | Domain, store links, the one-sentence positioning, structured-data facts (`feature_list`, `org_same_as`) |
 
 Adding a page: write it in `_pages/` (or `_pages/vi/`) with `lang`, `alt` (the
 other language's URL), `title`, `seo_title` (≤ 60 characters), `description`
 (≤ 160), `lede` (a 2–3 sentence direct answer), `schema` and `last_modified`.
 Write both languages and point their `alt`s at each other, then add the page to
-`llms.txt` and the footer links in `_data/`.
+`llms.txt` and the footer links in `_data/ui.yml`.
 
 `/get/` (`_pages/get.html`) sends phones to their store; the QR code in the
 closing section (`assets/qr-get.svg`) points there.

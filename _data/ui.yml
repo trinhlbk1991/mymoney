@@ -1,5 +1,6 @@
 # Interface strings for the long-form pages (_layouts/page.html and its
-# includes). The home page's copy is in _data/home/.
+# includes), and the footer links of every page. The rest of the home page's
+# copy is in _data/home/.
 en:
   home: Home
   home_url: /

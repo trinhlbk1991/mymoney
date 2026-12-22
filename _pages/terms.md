@@ -3,7 +3,6 @@ layout: page
 title: Terms & Conditions
 eyebrow: Last updated 22 December 2026
 description: The terms you agree to when you use the myMoney app.
-include_in_header: false
 last_modified: 2026-12-22
 ---
 

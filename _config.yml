@@ -18,7 +18,6 @@ playstore_link: https://play.google.com/store/apps/details?id=com.icedtealabs.my
 # web-en-hero, so you can see which page and button sent each install. Google
 # Play buttons already carry utm_ referrer tags.
 appstore_provider_token: 126828956
-presskit_download_link:
 
 # The app's own launcher icon, from mymoney-mobile's assets/ic_launcher.png,
 # resized to 180px — the largest size anything here asks for (iOS home
@@ -84,9 +83,7 @@ your_name: Trinh Le
 your_link: https://trinhlbk.dev
 your_city: Ho Chi Minh City
 email_address: trinhlbk1991@gmail.com
-instagram_username: trinhlbk
 twitter_username: trinhlbk1991
-github_username: trinhlbk1991
 
 # Theme — lime is the app's own accent. The other two ship as alternates in the
 # design file: oklch(0.88 0.14 95) amber, oklch(0.86 0.10 200) sky.
@@ -103,12 +100,9 @@ sass:
 exclude:
   - tool
   - docs
-  - _refs
-  - bin
   - vendor
   - LICENSE
   - README.md
-  - CNAME
   - node_modules
   - wrangler.toml
   - Gemfile
@@ -117,9 +111,6 @@ exclude:
 include:
   - _headers
   - _redirects
-
-keep_files:
-  - .well-known
 
 collections:
   pages:

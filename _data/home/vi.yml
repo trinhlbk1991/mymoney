@@ -1,7 +1,6 @@
 # Vietnamese copy for /vi/. Same keys as _data/home/en.yml.
 
 lang: vi
-locale: vi_VN
 last_modified: 2026-12-22 # bump when the home page copy changes; feeds the sitemap
 url: /vi/
 seo_title: "myMoney: App quản lý chi tiêu tự ghi giao dịch bằng AI"
@@ -298,14 +297,3 @@ close:
 
 footer:
   made: "myMoney · do Trinh Le làm tại TP.HCM"
-  learn:
-    - [/vi/tu-ghi-giao-dich/, Tự ghi giao dịch]
-    - [/vi/quyen-rieng-tu/, Quyền riêng tư]
-    - [/vi/bang-gia/, Bảng giá]
-    - [/vi/huong-dan/, Hướng dẫn]
-    - [/vi/blog/, Blog]
-  legal:
-    - [/privacypolicy/, Chính sách bảo mật]
-    - [/terms/, Điều khoản]
-    - [/changelog/, Nhật ký cập nhật]
-    - [/deleteaccount/, Xóa tài khoản]

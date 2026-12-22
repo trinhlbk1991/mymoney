@@ -3,7 +3,6 @@
 # by _layouts/home.html, so crawlers see every word without running JS.
 
 lang: en
-locale: en_US
 last_modified: 2026-12-22 # bump when the home page copy changes; feeds the sitemap
 url: /
 # <title>. Leads with the words people search for.
@@ -300,14 +299,3 @@ close:
 
 footer:
   made: "myMoney · made by Trinh Le in Ho Chi Minh City"
-  learn:
-    - [/auto-capture/, Auto-capture]
-    - [/privacy-by-design/, How privacy works]
-    - [/pricing/, Pricing]
-    - [/guides/, Guides]
-    - [/blog/, Blog]
-  legal:
-    - [/privacypolicy/, Privacy policy]
-    - [/terms/, Terms]
-    - [/changelog/, Changelog]
-    - [/deleteaccount/, Delete account]

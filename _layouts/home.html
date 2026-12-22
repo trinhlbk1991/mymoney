@@ -6,6 +6,7 @@
 # the store order on Android.
 ---
 {%- assign t = site.data.home[page.lang] -%}
+{%- assign ui = site.data.ui[page.lang] -%}
 {%- assign other = 'vi' -%}{%- if page.lang == 'vi' -%}{%- assign other = 'en' -%}{%- endif -%}
 <!DOCTYPE html>
 <html lang="{{ t.lang }}">
@@ -187,12 +188,12 @@
 <footer class="wrap foot">
   <span>{{ t.footer.made }}</span>
   <nav aria-label="Learn more">
-    {%- for l in t.footer.learn %}
+    {%- for l in ui.learn %}
     <a href="{{ l[0] | relative_url }}">{{ l[1] }}</a>
     {%- endfor %}
   </nav>
   <nav aria-label="Legal">
-    {%- for l in t.footer.legal %}
+    {%- for l in ui.legal %}
     <a href="{{ l[0] | relative_url }}">{{ l[1] }}</a>
     {%- endfor %}
   </nav>
