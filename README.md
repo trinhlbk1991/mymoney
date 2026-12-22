@@ -56,9 +56,9 @@ closing section points there.
 - `llms.txt` is a plain summary of the app for AI assistants. Keep its facts in
   step with the app.
 - Store buttons carry the campaign `web-<lang>-<place>` (such as `web-vi-hero` or
-  `web-en-blog`): on Google Play now (`utm_source=website`), and on the App Store
-  once `appstore_provider_token` is set in `_config.yml`. The QR code's `/get/`
-  page keeps the tag when it redirects.
+  `web-en-blog`, cut at Apple's 30 characters): `utm_campaign` on Google Play,
+  `ct` on the App Store with the `appstore_provider_token` from `_config.yml`. The
+  QR code's `/get/` page keeps the tag when it redirects.
 - `_redirects` sends the removed `/habita/` pages home.
 - The plan behind all this is in `docs/seo-visibility-plan.md` (not published).
 

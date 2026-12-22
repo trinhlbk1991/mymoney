@@ -17,7 +17,7 @@ playstore_link: https://play.google.com/store/apps/details?id=com.icedtealabs.my
 # is set here, every App Store button carries a campaign token (ct) such as
 # web-en-hero, so you can see which page and button sent each install. Google
 # Play buttons already carry utm_ referrer tags.
-appstore_provider_token:
+appstore_provider_token: 126828956
 presskit_download_link:
 
 # The app's own launcher icon, from mymoney-mobile's assets/ic_launcher.png,
