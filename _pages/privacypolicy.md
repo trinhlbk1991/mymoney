@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Privacy Policy
-eyebrow: Last updated 24 October 2026
+eyebrow: Last updated 22 December 2026
 description: How myMoney handles your data — what stays on your device, what third-party services see, and how to delete everything.
 include_in_header: false
-last_modified: 2026-10-24
+last_modified: 2026-12-22
 ---
 
 Trinh Le built the myMoney app. This Service is provided by Trinh Le and is intended for use as is. This page informs you of the policies regarding the collection, use, and disclosure of Personal Information for anyone who uses the Service.
@@ -31,23 +31,23 @@ The app does use third-party services that may collect information used to ident
 *   [Firebase AI Logic and the Gemini API](https://ai.google.dev/gemini-api/terms) (only if you turn on reading transactions from notifications)
 *   [Facebook](https://www.facebook.com/about/privacy/update/printable)
 
-## Reading transactions from notifications (Android)
+## Reading transactions from notifications
 
-myMoney Pro on Android can turn notifications from your banking and payment apps into transactions. This is off until you turn it on, and Android asks you to grant notification access first.
+myMoney can turn notifications from your banking and payment apps into transactions, on Android and on iPhone (iOS 27 or later). This is off until you turn it on. On Android, the system asks you to grant notification access first. On iPhone, myMoney cannot read notifications itself: it receives only what a Shortcuts automation that you create passes to it.
 
-**What is read.** Only notifications from the apps you add to the list in Settings. Notifications from every other app are ignored: they are never stored or sent anywhere. Of a listed app's notifications, only those containing a number are read.
+**What is read.** On Android, only notifications from the apps you add to the list in Settings. On iPhone, only notifications from the apps you pick in the Shortcuts automation. Notifications from every other app are ignored: they are never stored or sent anywhere. Of the notifications from the apps you picked, only those containing a number are read.
 
 **What leaves your phone.** For each notification read, myMoney sends the following to Google's Gemini AI, through Firebase AI Logic, so it can work out the amount, the direction, the currency and the category:
 
 *   the notification's title and text, exactly as the app posted it. Depending on your bank, this can include amounts, merchant or counterparty names, transfer messages, your account balance, and all or part of an account number;
-*   the name of the app that posted it;
+*   the name of the app that posted it (on iPhone, the name myMoney has for the Shortcuts automation, or the bank's name if it is in the notification);
 *   your category names and the currency of the wallet the transaction goes to.
 
-Google processes this to return the result and acts as a service provider. Trinh Le does not receive or store any of it.
+Google processes this to return the result and acts as a service provider. Trinh Le does not receive or store any of it, unless you choose to report a notification that was read wrong: the Report button prepares an email to Trinh Le with that notification's text and the app's log, and nothing is sent until you send the email.
 
 **What is kept, and where.** The result is kept only in the app's database on your phone, waiting for you to confirm it, or saved as a transaction if you chose to save automatically. Items you have confirmed or dismissed are deleted after 30 days. None of it is included in backups.
 
-**How to stop.** Turn it off in Settings, or revoke myMoney's notification access in Android's settings. Once it is off, nothing more is read, and any notifications waiting to be read are discarded.
+**How to stop.** Turn it off in Settings, or revoke myMoney's notification access in Android's settings, or delete the automation in Shortcuts on iPhone. Once it is off, nothing more is read, and any notifications waiting to be read are discarded.
 
 ## Log data
 
@@ -90,7 +90,7 @@ You can delete your account and all associated data from inside the app at any t
 
 This Privacy Policy may be updated from time to time. You are advised to review this page periodically for any changes. You will be notified of any changes by the new Privacy Policy being posted on this page.
 
-This policy is effective as of 24 October 2026.
+This policy is effective as of 22 December 2026.
 
 ## Contact
 

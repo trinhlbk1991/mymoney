@@ -15,7 +15,7 @@ lede: >-
   number you can check before you pay.
 schema: article
 date_published: 2026-11-16
-last_modified: 2026-11-16
+last_modified: 2026-12-22
 breadcrumb:
   - [Guides, /guides/]
 related:
@@ -71,4 +71,10 @@ You spend 180,000₫ today. Tomorrow you have 2,620,000₫ left over 9 days, so 
 
 ## How myMoney does it
 
-Set one monthly budget and myMoney shows your **safe to spend per day** at the top of the budget screen, with how much is left and how many days to go. It updates the moment a payment is logged, and with [auto-capture](/auto-capture/) that's as soon as your bank's notification arrives. Category budgets show which one is running hot, and goals tell you how much to put aside each month.
+Set one monthly budget and myMoney shows your **safe to spend per day** at the top of the budget screen, with how much is left and how many days to go. It updates the moment a payment is logged, and with [auto-capture](/auto-capture/) that's as soon as your bank's notification arrives. If you have recurring bills set up in myMoney, it also sets aside the ones still to come this month:
+
+**Safe to spend today = (monthly budget − spent before today − recurring bills still to come) ÷ days left, counting today**
+
+In the example above, a 1,000,000₫ bill due on the 25th would make it (2,800,000 − 1,000,000) ÷ 10 = **180,000₫** a day. If you took your fixed bills out of the budget already, don't add them as recurring transactions too, or they count twice.
+
+Category budgets show which one is running hot, and goals tell you how much to put aside each month.

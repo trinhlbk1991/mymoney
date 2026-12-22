@@ -15,7 +15,7 @@ lede: >-
   một con số nhỏ bạn có thể nhớ trước mỗi lần thanh toán.
 schema: article
 date_published: 2026-11-16
-last_modified: 2026-11-16
+last_modified: 2026-12-22
 breadcrumb:
   - [Hướng dẫn, /vi/huong-dan/]
 related:
@@ -71,4 +71,10 @@ Hôm nay bạn chi 180.000₫. Ngày mai bạn còn 2.620.000₫ cho 9 ngày, n�
 
 ## myMoney làm điều này thế nào
 
-Đặt một ngân sách tháng, myMoney hiện **số tiền có thể chi mỗi ngày** ở đầu màn hình ngân sách, kèm số tiền còn lại và số ngày còn lại. Con số cập nhật ngay khi có giao dịch mới, và với [Tự ghi giao dịch](/vi/tu-ghi-giao-dich/) thì đó là lúc thông báo ngân hàng vừa đến. Ngân sách danh mục cho biết mục nào sắp vượt, còn mục tiêu cho biết mỗi tháng cần để dành bao nhiêu.
+Đặt một ngân sách tháng, myMoney hiện **số tiền có thể chi mỗi ngày** ở đầu màn hình ngân sách, kèm số tiền còn lại và số ngày còn lại. Con số cập nhật ngay khi có giao dịch mới, và với [Tự ghi giao dịch](/vi/tu-ghi-giao-dich/) thì đó là lúc thông báo ngân hàng vừa đến. Nếu bạn có đặt giao dịch định kỳ trong myMoney, ứng dụng còn giữ lại tiền cho những khoản sắp đến hạn trong tháng:
+
+**Có thể chi hôm nay = (ngân sách tháng − đã chi trước hôm nay − khoản định kỳ sắp đến) ÷ số ngày còn lại, tính cả hôm nay**
+
+Với ví dụ ở trên, nếu có hóa đơn 1.000.000₫ đến hạn ngày 25 thì mức chi là (2.800.000 − 1.000.000) ÷ 10 = **180.000₫** mỗi ngày. Nếu bạn đã trừ hóa đơn cố định ra khỏi ngân sách từ đầu thì đừng thêm chúng làm giao dịch định kỳ nữa, kẻo bị tính hai lần.
+
+Ngân sách danh mục cho biết mục nào sắp vượt, còn mục tiêu cho biết mỗi tháng cần để dành bao nhiêu.

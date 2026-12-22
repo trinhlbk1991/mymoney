@@ -204,7 +204,7 @@ acc:
     items:
       - icon: send
         t: Gemini nhận được gì
-        b: "Chỉ nội dung thông báo từ ứng dụng bạn chọn, tên ứng dụng đó và tên các danh mục của bạn."
+        b: "Chỉ nội dung thông báo từ ứng dụng bạn chọn, tên ứng dụng đó, tên các danh mục và loại tiền của ví."
       - icon: ban
         t: Không bao giờ cần đăng nhập ngân hàng
         b: "myMoney không kết nối với ngân hàng, chỉ đọc những gì đã có trên điện thoại."
@@ -214,7 +214,7 @@ acc:
           Giao dịch, ngân sách và mục tiêu nằm trên máy bạn. Bản sao lưu lên
           Google Drive của chính bạn, chỉ khi bạn bật.
     card:
-      - [send, lime, Gửi cho Gemini, "Nội dung thông báo, tên ứng dụng, tên danh mục"]
+      - [send, lime, Gửi cho Gemini, "Nội dung thông báo, tên ứng dụng, tên danh mục, loại tiền của ví"]
       - [ban, peach, Không bao giờ đọc hay gửi, "Đăng nhập ngân hàng, ứng dụng khác, lịch sử giao dịch"]
       - [phone, sky, Lưu trên điện thoại, "Giao dịch, ngân sách, mục tiêu"]
 

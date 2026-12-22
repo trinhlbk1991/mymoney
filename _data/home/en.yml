@@ -207,7 +207,7 @@ acc:
     items:
       - icon: send
         t: What Gemini sees
-        b: "Only the text of a notification from an app you picked, that app's name, and your category names."
+        b: "Only the text of a notification from an app you picked, that app's name, your category names and your wallet's currency."
       - icon: ban
         t: No bank login, ever
         b: myMoney never connects to your bank. It reads what's already on your phone.
@@ -217,7 +217,7 @@ acc:
           Transactions, budgets and goals live on your device. Backups go to
           your own Google Drive, only if you turn them on.
     card:
-      - [send, lime, Sent to Gemini, "Notification text, app name, category names"]
+      - [send, lime, Sent to Gemini, "Notification text, app name, category names, wallet currency"]
       - [ban, peach, Never read or sent, "Bank login, other apps, your history"]
       - [phone, sky, Kept on your phone, "Transactions, budgets, goals"]
 

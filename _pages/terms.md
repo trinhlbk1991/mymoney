@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Terms & Conditions
-eyebrow: Last updated 12 September 2026
+eyebrow: Last updated 22 December 2026
 description: The terms you agree to when you use the myMoney app.
 include_in_header: false
-last_modified: 2026-09-12
+last_modified: 2026-12-22
 ---
 
 By downloading or using the myMoney app ("the App"), these terms will automatically apply to you. Please read them carefully before using the App. You are not allowed to copy or modify the App, any part of the App, or its trademarks in any way. You are not allowed to attempt to extract the source code of the App, translate the App into other languages, or make derivative versions. The App itself, and all the trademarks, copyright, database rights, and other intellectual property rights related to it, still belong to Trinh Le.
@@ -29,6 +29,7 @@ The App does use third-party services that declare their own Terms and Condition
 *   [Google Analytics for Firebase](https://firebase.google.com/terms/analytics)
 *   [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
 *   [AdMob](https://developers.google.com/admob/terms)
+*   [Firebase AI Logic and the Gemini API](https://ai.google.dev/gemini-api/terms) (only if you turn on reading transactions from notifications)
 
 ## Connection and device
 
@@ -52,7 +53,7 @@ Trinh Le may also wish to stop providing the App, and may terminate use of it at
 
 These Terms and Conditions may be updated from time to time. You are advised to review this page periodically for any changes. You will be notified of any changes by the new Terms and Conditions being posted on this page.
 
-These terms are effective as of 12 September 2026.
+These terms are effective as of 22 December 2026.
 
 ## Contact
 
