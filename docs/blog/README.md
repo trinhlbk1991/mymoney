@@ -63,7 +63,8 @@ answer `author_questions` in `author_notes` before `draft_date`.
    the paths created, and open **one pull request per post** titled
    `Blog: <English or Vietnamese title> (publish <publish_date>)`.
 6. **Don't merge.** A person reviews each post and merges it on or after
-   `publish_date`. Merging deploys the site. After the merge, the reviewer (or
+   `publish_date`. Merging deploys the site (a post merged early goes live on its
+   date). After the merge, the reviewer (or
    the next run, if it sees the post on `main`) sets `status: published`.
 
 Status values: `planned` → `drafted` (PR open) → `published` (on `main`), or
@@ -210,7 +211,7 @@ Set `status: blocked` with the note `missed season` and report it.
 
 ## 6. Checks before opening the PR
 
-- [ ] `bundle exec jekyll build` succeeds and the post renders at its permalink.
+- [ ] `bundle exec jekyll build --future && ruby tool/check.rb` passes and the post renders at its permalink.
 - [ ] `seo_title` ≤ 60 and `description` ≤ 155 characters.
 - [ ] Exactly one `<h1>` on the page (the layout's), no `#` headings in the body.
 - [ ] Every internal link resolves to a built page; external links are https.
