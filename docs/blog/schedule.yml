@@ -259,7 +259,7 @@ posts:
       - _posts/2026-12-15-year-end-money-review.md
 
   - id: P05
-    status: drafted
+    status: published
     series: money-basics
     seasonal: true
     draft_date: 2026-12-15
@@ -303,7 +303,7 @@ posts:
       - _posts/2026-12-22-lap-ngan-sach-tet.md
 
   - id: P06
-    status: planned
+    status: drafted
     series: money-basics
     seasonal: true
     draft_date: 2026-12-22
@@ -346,7 +346,8 @@ posts:
       For the tax question, don't state thresholds or rates; say a Tết bonus
       generally counts as taxable income in Vietnam and point to the employer's
       payroll team or the tax authority (gdt.gov.vn) for the exact amount.
-    files: []
+    files:
+      - _posts/2026-12-29-thuong-tet-nen-dung-the-nao.md
 
   # ---------------------------------------------------------------- Jan 2027
   - id: P07
