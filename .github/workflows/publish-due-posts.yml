@@ -1,0 +1,24 @@
+# A post merged before its date is skipped by the build. On its date, push an
+# empty commit so Cloudflare rebuilds the site and the post goes live.
+name: Publish due posts
+on:
+  schedule:
+    - cron: "23 17 * * *" # 00:23 in Vietnam
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          today=$(TZ=Asia/Ho_Chi_Minh date +%F)
+          if ! ls _posts/"$today"-*.md; then
+            echo "No post dated $today"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "Publish posts dated $today"
+          git push

@@ -110,8 +110,6 @@ exclude:
   - README.md
   - CNAME
   - node_modules
-  - package.json
-  - package-lock.json
   - wrangler.toml
   - Gemfile
   - Gemfile.lock
@@ -131,8 +129,11 @@ collections:
 markdown: kramdown
 
 # Blog posts live in _posts/ with explicit permalinks. Posts dated in the future
-# are not built (Jekyll default), so merging a post early does not publish it.
+# are not built (Jekyll default). A post merged early goes live when
+# .github/workflows/publish-due-posts.yml triggers a deploy on its date. Dates are
+# Vietnam dates; without the timezone, the UTC build server is 7 hours behind.
 future: false
+timezone: Asia/Ho_Chi_Minh
 
 # Every post is an Article in the structured data, even if its front matter
 # forgets to say so.

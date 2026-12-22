@@ -80,13 +80,16 @@ In the Cloudflare dashboard, open the Worker, then **Settings → Build**:
 
 | Setting | Value |
 | --- | --- |
-| Build command | `bundle exec jekyll build` |
+| Build command | empty, or `bundle exec jekyll build` |
 | Deploy command | `npx wrangler deploy` (the default) |
 | Branch control | `main` |
 
-The build command is what generates `_site`. Without it the deploy fails with
-`Missing entry-point to Worker script or to assets directory`, because there is
-nothing in the assets directory to upload.
+`wrangler deploy` also runs the Jekyll build itself (`[build]` in
+`wrangler.toml`), so the dashboard's build command is optional: with both, the
+site is built twice.
+
+Every push to `main` deploys. `.github/workflows/publish-due-posts.yml` pushes an
+empty commit on the day a post is dated, so a post merged early still goes live.
 
 Cloudflare's build image ships Ruby 3.4.4 by default, which is what this site
 needs (every gem requires only >= 3.2), so no version pin is required. To force
@@ -99,9 +102,8 @@ Then add the custom domain under the Worker's **Domains & Routes**, and set
 ### From your machine
 
 ```sh
-bundle exec jekyll build
-npx wrangler deploy
+npx wrangler deploy   # builds _site first
 ```
 
-`_headers` sets long cache lifetimes for `/assets/*` and basic security headers;
+`_headers` sets a long cache lifetime for the fonts and basic security headers;
 Workers static assets reads it from the build output.

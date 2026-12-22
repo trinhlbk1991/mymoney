@@ -74,8 +74,8 @@
 	{% endif %}
 
 	<link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/manrope-latin.woff2' | relative_url }}" crossorigin>
-	<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
-	{% if is_home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">{% else %}<link rel="stylesheet" href="{{ '/main.css' | relative_url }}">{% endif %}
+	<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}?v=2">
+	{% if is_home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=2">{% else %}<link rel="stylesheet" href="{{ '/main.css' | relative_url }}">{% endif %}
 
 	{%- comment -%} Structured data. The Organization and the app are declared once, on the home pages, and referenced by @id everywhere else. {%- endcomment -%}
 	{%- capture org_id %}{{ '/' | absolute_url }}#org{% endcapture -%}
