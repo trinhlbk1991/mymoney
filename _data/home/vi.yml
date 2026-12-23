@@ -23,63 +23,14 @@ store:
   play_small: Tải về trên
 
 hero:
-  h1: Tự ghi chi tiêu từ thông báo ngân hàng.
+  # The headline, in two parts: the second is set in green on its own line.
+  h1: [Tự ghi chi tiêu, từ thông báo ngân hàng.]
   sub: >-
     myMoney Finance là app quản lý chi tiêu tự động cho iPhone và Android. Ứng
     dụng đọc thông báo thanh toán mà ngân hàng gửi về và tự ghi lại từng giao dịch,
     không cần đăng nhập ngân hàng, không cần gõ.
   note: Tải miễn phí · Không cần đăng nhập ngân hàng · Bản trả phí mua một lần
-  picker_label: Tính năng
-  prev: Tính năng trước
-  next: Tính năng tiếp theo
-  learn_more: Xem thêm
   screen_alt: "Màn hình %s của myMoney"
-
-feats:
-  - icon: bolt
-    col: lime
-    grad: g-lime
-    shot: capture-inbox
-    y: 0.15
-    href: /vi/tu-ghi-giao-dich/
-    tag: Tự ghi giao dịch
-    h: Mỗi khoản chi đều được ghi, không cần gõ
-    p: >-
-      Chọn ứng dụng ngân hàng và ví điện tử. Mỗi thông báo thanh toán sẽ thành
-      một giao dịch, có sẵn số tiền, nơi chi, danh mục và ví.
-  - icon: gauge
-    col: sky
-    grad: g-sky
-    shot: budget
-    y: 0.06
-    href: "#plan"
-    tag: Ngân sách
-    h: Biết hôm nay còn được tiêu bao nhiêu
-    p: >-
-      Đặt một ngân sách tháng. myMoney chia thành số tiền có thể chi mỗi ngày,
-      cập nhật sau mỗi khoản chi.
-  - icon: flag
-    col: peach
-    grad: g-peach
-    shot: goals
-    y: 0.06
-    href: "#plan"
-    tag: Mục tiêu
-    h: Tiết kiệm cho điều quan trọng, từng tháng một
-    p: >-
-      Chọn số tiền và ngày cần đạt. myMoney tính mỗi tháng cần để dành bao
-      nhiêu và nhắc bạn khi đến lúc.
-  - icon: chart
-    col: lilac
-    grad: g-sky
-    shot: report
-    y: 0.07
-    href: "#plan"
-    tag: Báo cáo
-    h: Xem tháng này tiền đã đi đâu
-    p: >-
-      Số tiền giữ lại, tỷ lệ tiết kiệm và mức chi mỗi ngày, kèm nhận xét dễ
-      hiểu khi bạn chi quá tay.
 
 flow:
   eyebrow: Cách hoạt động
@@ -88,143 +39,148 @@ flow:
   cta: Tải myMoney miễn phí
   methods: [Thẻ, Mã QR, Ví]
   steps:
-    - icon: card
-      methods: true
-      grad: g-sky
+    - shot: methods
       h: Thanh toán
       lead: Dùng thẻ, mã QR hoặc ví điện tử như bình thường.
       items:
-        - [bell, sky, Ngân hàng gửi thông báo như mọi khi]
-        - [phone, lime, "Không cần mở ứng dụng, không cần gõ"]
-    - icon: bolt
-      shot: capture-inbox
-      y: 0.15
-      grad: g-lime
+        - [bell, Ngân hàng gửi thông báo như mọi khi]
+        - [phone, "Không cần mở ứng dụng, không cần gõ"]
+    - shot: capture-inbox
       h: Tự ghi
       lead: Gemini đọc thông báo và điền sẵn giao dịch.
       items:
-        - [tag, lime, "Số tiền, nơi chi và danh mục"]
-        - [card, sky, Đúng ví nhờ số cuối của thẻ]
-        - [ban, peach, Bỏ qua tin khuyến mãi và mã OTP]
-    - icon: inbox
-      shot: capture-inbox
-      y: 0.33
-      grad: g-peach
+        - [tag, "Số tiền, nơi chi và danh mục"]
+        - [card, Đúng ví nhờ số cuối của thẻ]
+        - [ban, Bỏ qua tin khuyến mãi và mã OTP]
+    - shot: capture-inbox
+      zoom: true
       h: Xem lại
       lead: "Xác nhận bằng một chạm, hoặc để ứng dụng tự lưu."
       items:
-        - [inbox, peach, Mọi giao dịch chờ trong mục Cần xem lại]
-        - [check, lime, Sửa được mọi thông tin trước khi lưu]
-        - [tag, lilac, Quy tắc từ khóa cho danh mục]
-    - icon: gauge
-      shot: budget
-      y: 0.06
-      grad: g-mint
+        - [inbox, Mọi giao dịch chờ trong mục Cần xem lại]
+        - [check, Sửa được mọi thông tin trước khi lưu]
+        - [tag, Quy tắc từ khóa cho danh mục]
+    - shot: budget
       h: Lên kế hoạch
       lead: Ngân sách và mục tiêu cập nhật ngay khi có giao dịch mới.
       items:
-        - [gauge, mint, Số tiền có thể chi mỗi ngày]
-        - [flag, peach, Mục tiêu kèm số tiền mỗi tháng]
-        - [chart, sky, Báo cáo mỗi tháng]
+        - [gauge, Số tiền có thể chi mỗi ngày]
+        - [flag, Mục tiêu kèm số tiền mỗi tháng]
+        - [chart, Báo cáo mỗi tháng]
 
-guide_caption: "iPhone: một lệnh tự động trong Phím tắt"
-guide_alt: ["Lệnh tự động trong Phím tắt: Khi tôi nhận được thông báo", "Tác vụ Phím tắt: Capture Notification với myMoney"]
-free_card:
-  label: giao dịch tự ghi miễn phí
-  then: "Sau đó: Bánh Xèo, mua một lần"
+# The dark section. The mock notification matches the capture-inbox screenshot.
+capture:
+  tag: Tự ghi giao dịch
+  h2: Mỗi khoản chi đều được ghi, không cần gõ
+  p: >-
+    Chọn ứng dụng ngân hàng và ví điện tử. Mỗi thông báo thanh toán sẽ thành
+    một giao dịch, có sẵn số tiền, nơi chi, danh mục và ví.
+  more: { href: /vi/tu-ghi-giao-dich/, text: Tự ghi giao dịch hoạt động thế nào }
+  apps:
+    t: Chỉ những ứng dụng bạn chọn
+    b: "Thông báo từ mọi ứng dụng khác không bao giờ được đọc, lưu hay gửi đi."
+    rows: [[NH Sen Xanh, true], [Ví PayFlow, true], [Mọi ứng dụng khác, false]]
+  digits:
+    t: Đúng ví nhờ số cuối của thẻ
+    b: "Thêm 3–4 số cuối của thẻ, giao dịch của thẻ đó sẽ tự vào đúng ví."
+    from: NH Sen Xanh
+    text: "Thẻ Sen Xanh ••4821: -390.000đ cho Cloudstream."
+    name: Cloudstream
+    wallet: Thẻ tín dụng
+    amount: "-390,000 ₫"
+  guide:
+    t: Dùng được trên Android và iPhone
+    b: >-
+      Android đọc thông báo sau khi bạn cho phép truy cập. iPhone (iOS 27
+      trở lên) dùng một lệnh tự động trong Phím tắt, có hướng dẫn từng bước
+      trong ứng dụng.
+    caption: "iPhone: một lệnh tự động trong Phím tắt"
+    alt: ["Lệnh tự động trong Phím tắt: Khi tôi nhận được thông báo", "Tác vụ Phím tắt: Capture Notification với myMoney"]
+  free:
+    t: Dùng thử 3 lần miễn phí
+    b: "3 giao dịch tự ghi đầu tiên được miễn phí. Từ giao dịch thứ 4 trở đi cần Bánh Xèo."
+    label: giao dịch tự ghi miễn phí
+    then: "Sau đó: Bánh Xèo, mua một lần"
 
-acc:
-  - id: capture
-    icon: bolt
-    col: lime
-    grad: g-lime
-    tag: Tự ghi giao dịch
-    h: Ghi chép chi tiêu nhẹ nhàng hơn
-    more: { href: /vi/tu-ghi-giao-dich/, text: Tự ghi giao dịch hoạt động thế nào }
-    items:
-      - icon: bell
-        shot: capture-inbox
-        y: 0.15
-        t: Chỉ những ứng dụng bạn chọn
-        b: "Thông báo từ mọi ứng dụng khác không bao giờ được đọc, lưu hay gửi đi."
-      - icon: card
-        shot: capture-inbox
-        y: 0.26
-        t: Đúng ví nhờ số cuối của thẻ
-        b: "Thêm 3–4 số cuối của thẻ, giao dịch của thẻ đó sẽ tự vào đúng ví."
-      - icon: phone
-        kind: guide
-        t: Dùng được trên Android và iPhone
-        b: >-
-          Android đọc thông báo sau khi bạn cho phép truy cập. iPhone (iOS 27
-          trở lên) dùng một lệnh tự động trong Phím tắt, có hướng dẫn từng bước
-          trong ứng dụng.
-      - icon: gift
-        kind: free
-        t: Dùng thử 3 lần miễn phí
-        b: "3 giao dịch tự ghi đầu tiên được miễn phí. Từ giao dịch thứ 4 trở đi cần Bánh Xèo."
-  - id: plan
-    flip: true
-    icon: gauge
-    col: sky
-    grad: g-sky
-    tag: Ngân sách & mục tiêu
-    h: Chi tiêu có con số rõ ràng
-    more: { href: /vi/huong-dan/ngan-sach-moi-ngay/, text: Cách chi tiêu theo mức mỗi ngày }
-    items:
-      - icon: gauge
-        shot: budget
-        y: 0.06
-        t: Có thể chi mỗi ngày
-        b: Ngân sách tháng được chia thành mức chi mỗi ngày, dễ nhớ.
-      - icon: tag
-        shot: budget
-        y: 0.33
-        t: Ngân sách theo danh mục
-        b: "Đặt hạn mức cho ăn uống, đi lại hay bất kỳ danh mục nào, và biết ngay mục nào sắp vượt."
-      - icon: flag
-        shot: goal-detail
-        y: 0.05
-        t: Mục tiêu tự tính giúp
-        b: Chọn số tiền và ngày cần đạt. myMoney tính số tiền mỗi tháng và nhắc bạn.
-      - icon: wallet
-        shot: wallets
-        y: 0.13
-        t: Mọi ví ở một nơi
-        b: "Tiền mặt, thẻ, ngân hàng và ví điện tử, tổng tài sản ở trên cùng."
-  - id: privacy
-    priv: true
-    icon: lock
-    col: peach
-    grad: g-peach
-    tag: Quyền riêng tư
-    h: Tiền của bạn, dữ liệu của bạn
-    more: { href: /vi/quyen-rieng-tu/, text: myMoney đọc gì và không bao giờ đụng tới gì }
-    items:
-      - icon: send
-        t: Gemini nhận được gì
-        b: "Chỉ nội dung thông báo từ ứng dụng bạn chọn, tên ứng dụng đó, tên các danh mục và loại tiền của ví."
-      - icon: ban
-        t: Không bao giờ cần đăng nhập ngân hàng
-        b: "myMoney không kết nối với ngân hàng, chỉ đọc những gì đã có trên điện thoại."
-      - icon: phone
-        t: Lưu trên điện thoại
-        b: >-
-          Giao dịch, ngân sách và mục tiêu nằm trên máy bạn. Bản sao lưu lên
-          Google Drive của chính bạn, chỉ khi bạn bật.
-    card:
-      - [send, lime, Gửi cho Gemini, "Nội dung thông báo, tên ứng dụng, tên danh mục, loại tiền của ví"]
-      - [ban, peach, Không bao giờ đọc hay gửi, "Đăng nhập ngân hàng, ứng dụng khác, lịch sử giao dịch"]
-      - [phone, sky, Lưu trên điện thoại, "Giao dịch, ngân sách, mục tiêu"]
+# The card grid. Its figures are the ones in the app screenshots in assets/real.
+plan:
+  tag: Ngân sách & mục tiêu
+  h2: Chi tiêu có con số rõ ràng
+  more: { href: /vi/huong-dan/ngan-sach-moi-ngay/, text: Cách chi tiêu theo mức mỗi ngày }
+  note: Số liệu mẫu trong ứng dụng.
+  budget:
+    tag: Ngân sách
+    h: Biết hôm nay còn được tiêu bao nhiêu
+    b: >-
+      Đặt một ngân sách tháng. myMoney chia thành số tiền có thể chi mỗi ngày,
+      cập nhật sau mỗi khoản chi.
+    label: Có thể chi mỗi ngày
+    value: "549,667 ₫"
+    sub: "Còn 1,649,000 ₫ · còn 3 ngày"
+    pct: 98
+    foot: ["Đã chi 103,351,000 ₫ · 98%", Vượt tiến độ 8%]
+    warn: true
+  report:
+    tag: Báo cáo
+    h: Xem tháng này tiền đã đi đâu
+    b: >-
+      Số tiền giữ lại, tỷ lệ tiết kiệm và mức chi mỗi ngày, kèm nhận xét dễ
+      hiểu khi bạn chi quá tay.
+    value: "+57,649,000 ₫"
+    sub: Tiết kiệm được · tỷ lệ tiết kiệm 36%
+  categories:
+    tag: Ngân sách theo danh mục
+    b: "Đặt hạn mức cho ăn uống, đi lại hay bất kỳ danh mục nào, và biết ngay mục nào sắp vượt."
+    # name, spent, note, bar width in %, over budget
+    rows:
+      - [Đi chợ, "18,800,000 ₫", "Vượt 6,800,000 ₫", 100, true]
+      - [Ăn uống, "17,341,000 ₫", "Vượt 4,341,000 ₫", 100, true]
+      - [Mua sắm, "6,840,000 ₫", "Vượt 340,000 ₫", 100, true]
+  goal:
+    tag: Mục tiêu
+    h: Tiết kiệm cho điều quan trọng, từng tháng một
+    b: >-
+      Chọn số tiền và ngày cần đạt. myMoney tính mỗi tháng cần để dành bao
+      nhiêu và nhắc bạn khi đến lúc.
+    name: Du lịch Nhật Bản
+    pct: 62
+    sub: "69,800,000 / 112,500,000 ₫"
+  wallets:
+    tag: Mọi ví ở một nơi
+    b: "Tiền mặt, thẻ, ngân hàng và ví điện tử, tổng tài sản ở trên cùng."
+    label: Tổng tài sản
+    value: "346,550,000 ₫"
+    rows: [[Vietcombank, "11,330,000 ₫"], [Tiền mặt, "4,940,000 ₫"], [MoMo, "44,790,000 ₫"]]
+
+privacy:
+  tag: Quyền riêng tư
+  h2: Tiền của bạn, dữ liệu của bạn
+  more: { href: /vi/quyen-rieng-tu/, text: myMoney đọc gì và không bao giờ đụng tới gì }
+  items:
+    - icon: send
+      t: Gemini nhận được gì
+      b: "Chỉ nội dung thông báo từ ứng dụng bạn chọn, tên ứng dụng đó, tên các danh mục và loại tiền của ví."
+    - icon: ban
+      t: Không bao giờ cần đăng nhập ngân hàng
+      b: "myMoney không kết nối với ngân hàng, chỉ đọc những gì đã có trên điện thoại."
+    - icon: phone
+      t: Lưu trên điện thoại
+      b: >-
+        Giao dịch, ngân sách và mục tiêu nằm trên máy bạn. Bản sao lưu lên
+        Google Drive của chính bạn, chỉ khi bạn bật.
+  card:
+    - [send, Gửi cho Gemini, "Nội dung thông báo, tên ứng dụng, tên danh mục, loại tiền của ví"]
+    - [ban, Không bao giờ đọc hay gửi, "Đăng nhập ngân hàng, ứng dụng khác, lịch sử giao dịch"]
+    - [phone, Lưu trên điện thoại, "Giao dịch, ngân sách, mục tiêu"]
 
 facts:
   eyebrow: Con số
   h2: Tóm lại là
   items:
-    - [0, g-lime, lần đăng nhập ngân hàng]
-    - [2, g-sky, chạm để ghi tay một khoản tiền mặt]
-    - [3, g-peach, lần tự ghi miễn phí để dùng thử]
-    - [1, g-mint, "lần thanh toán cho Bánh Xèo, không trả theo tháng"]
+    - [0, lần đăng nhập ngân hàng]
+    - [2, chạm để ghi tay một khoản tiền mặt]
+    - [3, lần tự ghi miễn phí để dùng thử]
+    - [1, "lần thanh toán cho Bánh Xèo, không trả theo tháng"]
 
 pricing:
   eyebrow: Bảng giá

@@ -2,8 +2,8 @@
 # The home page, in English (/, index.html) and Vietnamese (/vi/, vi/index.html).
 # The copy is in _data/home/<lang>.yml and is rendered here as static HTML, so
 # search engines and AI crawlers read every word without running JS.
-# assets/js/home.js only adds behaviour: the switcher timer, the accordions and
-# the store order on Android.
+# assets/js/home.js only adds behaviour: the current workflow step, the store
+# order on Android and the remembered language.
 ---
 {%- assign t = site.data.home[page.lang] -%}
 {%- assign ui = site.data.ui[page.lang] -%}
@@ -15,126 +15,190 @@
 
 <body>
 <header class="top" id="top">
-  <div class="wrap topIn">
-    <a class="brand" href="{{ t.url }}"><img src="{{ site.app_icon | relative_url }}" alt="" width="32" height="32">myMoney</a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#how">{{ t.nav.how }}</a>
-      <a href="#capture">{{ t.nav.features }}</a>
-      <a href="#privacy">{{ t.nav.privacy }}</a>
-      <a href="#pricing">{{ t.nav.pricing }}</a>
-      <a href="#faq">{{ t.nav.faq }}</a>
+  <a class="brand" href="{{ t.url }}"><img src="{{ site.app_icon | relative_url }}" alt="" width="32" height="32">myMoney</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#how">{{ t.nav.how }}</a>
+    <a href="#capture">{{ t.nav.features }}</a>
+    <a href="#privacy">{{ t.nav.privacy }}</a>
+    <a href="#pricing">{{ t.nav.pricing }}</a>
+    <a href="#faq">{{ t.nav.faq }}</a>
+  </nav>
+  <div class="topRight">
+    <nav class="lang" aria-label="{{ t.nav.lang_label }}">
+      <a href="/" hreflang="en" lang="en" data-lang="en"{% if t.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+      <a href="/vi/" hreflang="vi" lang="vi" data-lang="vi"{% if t.lang == 'vi' %} aria-current="page"{% endif %}>VI</a>
     </nav>
-    <div class="topRight">
-      <nav class="lang" aria-label="{{ t.nav.lang_label }}">
-        <a href="/" hreflang="en" lang="en" data-lang="en"{% if t.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
-        <a href="/vi/" hreflang="vi" lang="vi" data-lang="vi"{% if t.lang == 'vi' %} aria-current="page"{% endif %}>VI</a>
-      </nav>
-      <a class="btnDark" href="#get" data-store-link>{{ t.nav.get_app }}</a>
-    </div>
+    <a class="btn" href="#get" data-store-link>{{ t.nav.get_app }}</a>
   </div>
 </header>
 
 <main>
-  <div class="wrap">
-    <section class="heroPanel">
-      <h1>{{ t.hero.h1 }}</h1>
+  <section class="hero">
+    <div class="wrap">
+      <h1>{{ t.hero.h1[0] }} <span>{{ t.hero.h1[1] }}</span></h1>
       <p class="sub">{{ t.hero.sub }}</p>
       {% include home-stores.html t=t src="hero" %}
       <p class="heroNote">{{ t.hero.note }}</p>
-
-      <div class="picker" role="tablist" aria-label="{{ t.hero.picker_label }}">
-        <button type="button" class="arrow" id="prevFeat" aria-label="{{ t.hero.prev }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-        <span id="picks" style="display:flex; gap:10px">
-          {%- for f in t.feats %}
-          <button type="button" class="pick" role="tab" id="pick-{{ forloop.index0 }}" aria-controls="feat-{{ forloop.index0 }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="{{ f.tag }}" data-i="{{ forloop.index0 }}">{% include icon.html n=f.icon %}<svg class="ring" viewBox="0 0 54 54" aria-hidden="true"><rect x="1.5" y="1.5" width="51" height="51" rx="16" pathLength="100"/></svg></button>
-          {%- endfor %}
-        </span>
-        <button type="button" class="arrow" id="nextFeat" aria-label="{{ t.hero.next }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-      </div>
-      {%- for f in t.feats %}
-      <div class="featCard" role="tabpanel" id="feat-{{ forloop.index0 }}" aria-labelledby="pick-{{ forloop.index0 }}"{% unless forloop.first %} hidden{% endunless %}>
-        <div class="featText"><span class="tag"><i style="background:var(--{{ f.col }})">{% include icon.html n=f.icon %}</i>{{ f.tag }}</span>
-          <h2>{{ f.h }}</h2><p>{{ f.p }}</p>
-          <a class="more" href="{{ f.href }}">{{ t.hero.learn_more }} <span aria-hidden="true">→</span></a></div>
-        <div class="featVis {{ f.grad }}">{% assign alt = t.hero.screen_alt | replace: '%s', f.tag %}{% if forloop.first %}{% assign lz = false %}{% else %}{% assign lz = true %}{% endif %}{% include screen.html n=f.shot y=f.y lang=t.lang alt=alt lazy=lz %}</div>
-      </div>
-      {%- endfor %}
-    </section>
-  </div>
+    </div>
+    <div class="fan">
+      {%- assign alt = t.hero.screen_alt | replace: '%s', t.capture.tag %}
+      {% include screen.html n='capture-inbox' cls='fanL' lang=t.lang alt=alt %}
+      {%- assign alt = t.hero.screen_alt | replace: '%s', t.plan.report.tag %}
+      {% include screen.html n='report' cls='fanR' lang=t.lang alt=alt %}
+      {%- assign alt = t.hero.screen_alt | replace: '%s', t.plan.budget.tag %}
+      {% include screen.html n='budget' cls='fanC' lang=t.lang alt=alt %}
+    </div>
+  </section>
 
   <section class="sec" id="how">
     <div class="wrap">
-      <div class="flowPanel">
-        <div class="eyebrow">{{ t.flow.eyebrow }}</div>
+      <div class="head">
+        <div class="pill">{{ t.flow.eyebrow }}</div>
         <h2>{{ t.flow.h2 }}</h2>
         <p>{{ t.flow.p }}</p>
-        <a class="btnDark" href="#get">{{ t.flow.cta }}</a>
-        <div class="flow" id="flow">
-          {%- for s in t.flow.steps %}
-          <button type="button" class="step" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" data-i="{{ forloop.index0 }}"><h3>{{ s.h }}</h3><span class="lead">{{ s.lead }}</span><ul>
-            {%- for it in s.items %}<li><i style="background:var(--{{ it[1] }})">{% assign icn = it[0] %}{% include icon.html n=icn %}</i>{{ it[2] }}</li>{% endfor -%}
-            </ul><span class="stepVis {{ s.grad }}"><span class="stepIcon"><b>{% include icon.html n=s.icon %}</b></span>
-            {%- if s.methods -%}
-            <span class="methods"><span>{% include icon.html n='card' %}{{ t.flow.methods[0] }}</span><span>{% include icon.html n='qr' %}{{ t.flow.methods[1] }}</span><span>{% include icon.html n='phone' %}{{ t.flow.methods[2] }}</span></span>
-            {%- else -%}
-            {% include screen.html n=s.shot y=s.y lang=t.lang alt="" lazy=true %}
-            {%- endif -%}
-          </span></button>
+        <a class="btn" href="#get">{{ t.flow.cta }}</a>
+      </div>
+      {%- comment -%} On wide screens every .flowVis shares one sticky grid cell and home.js shows the current step's; on phones each sits under its step. {%- endcomment -%}
+      <div class="flow" id="flow">
+        {%- for s in t.flow.steps %}
+        <div class="step">
+          <div class="stepText">
+            <h3>{{ s.h }}</h3>
+            <p>{{ s.lead }}</p>
+            <ul>
+              {%- for it in s.items %}<li>{% assign icn = it[0] %}{% include icon.html n=icn %}{{ it[1] }}</li>{% endfor -%}
+            </ul>
+          </div>
+          <div class="flowVis{% if s.zoom %} zoom{% endif %}">
+            {%- if s.shot == 'methods' %}
+            <div class="methods"><span>{% include icon.html n='card' %}{{ t.flow.methods[0] }}</span><span>{% include icon.html n='qr' %}{{ t.flow.methods[1] }}</span><span>{% include icon.html n='phone' %}{{ t.flow.methods[2] }}</span></div>
+            {%- else %}
+            {% include screen.html n=s.shot lang=t.lang alt="" lazy=true %}
+            {%- endif %}
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+
+  {%- assign c = t.capture %}
+  <section class="sec dark" id="capture">
+    <div class="wrap">
+      <div class="head">
+        <div class="pill">{{ c.tag }}</div>
+        <h2>{{ c.h2 }}</h2>
+        <p>{{ c.p }}</p>
+        <a class="more" href="{{ c.more.href }}">{{ c.more.text }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="duo">
+        <div class="card rise"><h3>{{ c.apps.t }}</h3><p>{{ c.apps.b }}</p>
+          <div class="vis" aria-hidden="true">
+            {%- for r in c.apps.rows %}
+            <div class="row{% unless r[1] %} off{% endunless %}"><span>{{ r[0] }}</span><i class="switch"></i></div>
+            {%- endfor %}
+          </div>
+        </div>
+        <div class="card rise"><h3>{{ c.digits.t }}</h3><p>{{ c.digits.b }}</p>
+          <div class="vis" aria-hidden="true">
+            <div class="notif"><b>{% include icon.html n='bell' %}{{ c.digits.from }}</b>{{ c.digits.text }}</div>
+            <div class="txn">{% include icon.html n='card' %}<span><b>{{ c.digits.name }}</b>{{ c.digits.wallet }} ••4821</span><strong>{{ c.digits.amount }}</strong></div>
+          </div>
+        </div>
+        <div class="card rise"><h3>{{ c.guide.t }}</h3><p>{{ c.guide.b }}</p>
+          <div class="vis guide"><img src="/assets/guide/step_5.webp" alt="{{ c.guide.alt[0] }}" width="804" height="328" loading="lazy"><img src="/assets/guide/step_7.webp" alt="{{ c.guide.alt[1] }}" width="804" height="270" loading="lazy"><small>{{ c.guide.caption }}</small></div>
+        </div>
+        <div class="card rise"><h3>{{ c.free.t }}</h3><p>{{ c.free.b }}</p>
+          <div class="vis free"><b>3</b><span>{{ c.free.label }}</span><em>{{ c.free.then }}</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {%- assign p = t.plan %}
+  <section class="sec band" id="plan">
+    <div class="wrap">
+      <div class="head">
+        <div class="pill">{{ p.tag }}</div>
+        <h2>{{ p.h2 }}</h2>
+        <a class="more" href="{{ p.more.href }}">{{ p.more.text }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="bento">
+        <div class="card w7 rise"><div class="pill">{{ p.budget.tag }}</div><h3>{{ p.budget.h }}</h3><p>{{ p.budget.b }}</p>
+          <div class="fig"><small>{{ p.budget.label }}</small><b class="num">{{ p.budget.value }}</b><span>{{ p.budget.sub }}</span>
+            <span class="bar"><i style="width:{{ p.budget.pct }}%"></i></span>
+            <span class="ends"><span>{{ p.budget.foot[0] }}</span><strong{% if p.budget.warn %} class="over"{% endif %}>{{ p.budget.foot[1] }}</strong></span></div>
+        </div>
+        <div class="card w5 rise"><div class="pill">{{ p.report.tag }}</div><h3>{{ p.report.h }}</h3><p>{{ p.report.b }}</p>
+          <div class="fig"><b class="num">{{ p.report.value }}</b><span>{{ p.report.sub }}</span>
+            <span class="days" aria-hidden="true">{% assign days = '100,9,10,11,4,6,8,7,4,4,4,4,4,4,5,6,5,5,4,4,6,4,5,8,5,4,4,6' | split: ',' %}{% for d in days %}<i style="height:{{ d }}%"></i>{% endfor %}</span></div>
+        </div>
+        <div class="card w4 rise"><div class="pill">{{ p.categories.tag }}</div><p>{{ p.categories.b }}</p>
+          <div class="fig">
+            {%- for r in p.categories.rows %}
+            <span class="ends"><strong>{{ r[0] }}</strong><strong{% if r[4] %} class="over"{% endif %}>{{ r[1] }}</strong></span>
+            <span class="bar thin{% if r[4] %} hot{% endif %}"><i style="width:{{ r[3] }}%"></i></span>
+            <span class="catNote">{{ r[2] }}</span>
+            {%- endfor %}
+          </div>
+        </div>
+        <div class="card w4 rise"><div class="pill">{{ p.goal.tag }}</div><h3>{{ p.goal.h }}</h3><p>{{ p.goal.b }}</p>
+          <div class="fig goal"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" pathLength="100"/><circle class="on" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="{{ p.goal.pct }} 100"/></svg><b class="num">{{ p.goal.pct }}%</b><span><strong>{{ p.goal.name }}</strong>{{ p.goal.sub }}</span></div>
+        </div>
+        <div class="card w4 rise"><div class="pill">{{ p.wallets.tag }}</div><p>{{ p.wallets.b }}</p>
+          <div class="fig"><small>{{ p.wallets.label }}</small><b class="num">{{ p.wallets.value }}</b>
+            {%- for r in p.wallets.rows %}
+            <span class="ends line"><span>{{ r[0] }}</span><strong>{{ r[1] }}</strong></span>
+            {%- endfor %}
+          </div>
+        </div>
+      </div>
+      <p class="fine">{{ p.note }}</p>
+    </div>
+  </section>
+
+  {%- assign v = t.privacy %}
+  <section class="sec" id="privacy">
+    <div class="wrap split">
+      <div>
+        <div class="pill">{{ v.tag }}</div>
+        <h2>{{ v.h2 }}</h2>
+        <ul class="points">
+          {%- for it in v.items %}
+          <li>{% include icon.html n=it.icon %}<div><h3>{{ it.t }}</h3><p>{{ it.b }}</p></div></li>
+          {%- endfor %}
+        </ul>
+        <a class="more" href="{{ v.more.href }}">{{ v.more.text }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="privTile">
+        <div class="card">
+          {%- for r in v.card %}
+          <div class="privRow">{% assign icn = r[0] %}{% include icon.html n=icn %}<span><b>{{ r[1] }}</b>{{ r[2] }}</span></div>
           {%- endfor %}
         </div>
       </div>
     </div>
   </section>
 
-  {%- for d in t.acc %}
-  <section class="sec" id="{{ d.id }}" style="padding-top: 0">
-    <div class="wrap narrow"><div class="feat{% if d.flip %} flip{% endif %}" data-acc="{{ d.id }}">
-      <div class="featLeft"><span class="tag"><i style="background:var(--{{ d.col }})">{% include icon.html n=d.icon %}</i>{{ d.tag }}</span><h2>{{ d.h }}</h2>
-        <ul class="acc">
-          {%- for it in d.items %}
-          <li><button type="button" class="accBtn" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" data-k="{{ forloop.index0 }}">{% include icon.html n=it.icon cls='ic' %}<strong>{{ it.t }}</strong><span class="go">{% include icon.html n='arrow' %}</span><span class="body">{{ it.b }}</span></button></li>
-          {%- endfor %}
-        </ul>
-        {% if d.more %}<a class="more accMore" href="{{ d.more.href }}">{{ d.more.text }} <span aria-hidden="true">→</span></a>{% endif %}
-      </div>
-      {%- if d.priv %}
-      <div class="featTile priv {{ d.grad }}"><div class="privCard">
-        {%- for r in d.card %}<div class="privRow{% if forloop.first %} on{% endif %}" data-k="{{ forloop.index0 }}"><i style="background:var(--{{ r[1] }})">{% assign icn = r[0] %}{% include icon.html n=icn %}</i><span><b>{{ r[2] }}</b><span>{{ r[3] }}</span></span></div>{% endfor -%}
-      </div></div>
-      {%- else %}
-      {%- for it in d.items %}
-      {%- if it.kind == 'guide' %}
-      <div class="featTile center {{ d.grad }}" data-k="{{ forloop.index0 }}" hidden><div class="guide"><img src="/assets/guide/step_5.webp" alt="{{ t.guide_alt[0] }}" width="804" height="328" loading="lazy"><img src="/assets/guide/step_7.webp" alt="{{ t.guide_alt[1] }}" width="804" height="270" loading="lazy"><small>{{ t.guide_caption }}</small></div></div>
-      {%- elsif it.kind == 'free' %}
-      <div class="featTile center {{ d.grad }}" data-k="{{ forloop.index0 }}" hidden><div class="freeCard"><b>3</b><span>{{ t.free_card.label }}</span><em>{{ t.free_card.then }}</em></div></div>
-      {%- else %}
-      <div class="featTile {{ d.grad }}" data-k="{{ forloop.index0 }}"{% unless forloop.first %} hidden{% endunless %}>{% assign alt = 'myMoney: ' | append: it.t %}{% include screen.html n=it.shot y=it.y lang=t.lang alt=alt lazy=true %}</div>
-      {%- endif %}
-      {%- endfor %}
-      {%- endif %}
-    </div></div>
-  </section>
-  {%- endfor %}
-
-  <section class="sec" style="padding-top: 0">
+  <section class="sec flush">
     <div class="wrap">
-      <div class="center">
-        <div class="eyebrow">{{ t.facts.eyebrow }}</div>
-        <h2 class="secTitle">{{ t.facts.h2 }}</h2>
+      <div class="head mid">
+        <div class="pill">{{ t.facts.eyebrow }}</div>
+        <h2>{{ t.facts.h2 }}</h2>
       </div>
       <div class="facts">
         {%- for f in t.facts.items %}
-        <div class="fact {{ f[1] }}"><b>{{ f[0] }}</b><span>{{ f[2] }}</span></div>
+        <div class="fact"><b class="num">{{ f[0] }}</b><span>{{ f[1] }}</span></div>
         {%- endfor %}
       </div>
     </div>
   </section>
 
-  <section class="sec" id="pricing" style="padding-top: 0">
+  <section class="sec band" id="pricing">
     <div class="wrap narrow">
-      <div class="center">
-        <div class="eyebrow">{{ t.pricing.eyebrow }}</div>
-        <h2 class="secTitle">{{ t.pricing.h2 }}</h2>
+      <div class="head mid">
+        <div class="pill">{{ t.pricing.eyebrow }}</div>
+        <h2>{{ t.pricing.h2 }}</h2>
       </div>
       <div class="plans">
         <div class="plan">
@@ -157,15 +221,15 @@
           <p class="planNote">{{ t.pricing.pro.note }}</p>
         </div>
       </div>
-      <p class="center" style="margin-top: 28px"><a class="more" href="{{ t.pricing.more.href }}">{{ t.pricing.more.text }} <span aria-hidden="true">→</span></a></p>
+      <p class="mid"><a class="more" href="{{ t.pricing.more.href }}">{{ t.pricing.more.text }} <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
-  <section class="sec" id="faq" style="padding-top: 0">
-    <div class="wrap" style="max-width: 860px">
-      <div class="center">
-        <div class="eyebrow">FAQ</div>
-        <h2 class="secTitle">{{ t.faq.h2 }}</h2>
+  <section class="sec" id="faq">
+    <div class="wrap slim">
+      <div class="head mid">
+        <div class="pill">FAQ</div>
+        <h2>{{ t.faq.h2 }}</h2>
       </div>
       <div class="qs">
         {%- for item in t.faq.items %}
@@ -199,6 +263,6 @@
   </nav>
 </footer>
 
-<script src="{{ '/assets/js/home.js' | relative_url }}?v=2"></script>
+<script src="{{ '/assets/js/home.js' | relative_url }}?v=3"></script>
 </body>
 </html>

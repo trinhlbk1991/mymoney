@@ -28,7 +28,7 @@
 	<meta name="description" content="{{ page_desc }}">
 	<meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
 	<meta name="author" content="{{ site.your_name }}">
-	<meta name="theme-color" content="#EDEDE8">
+	<meta name="theme-color" content="#F3F7F3">
 	<link rel="canonical" href="{{ canonical }}">
 	{%- if is_home %}
 	<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
@@ -74,15 +74,18 @@
 	{% endif %}
 
 	<link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/manrope-latin.woff2' | relative_url }}" crossorigin>
-	<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}?v=2">
-	{% if is_home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=2">{% else %}<link rel="stylesheet" href="{{ '/main.css' | relative_url }}">{% endif %}
+	{% if lang == 'vi' %}<link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/quicksand-vietnamese.woff2' | relative_url }}" crossorigin>
+	{% else %}<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+	<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@1&amp;display=swap">
+	{% endif %}<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}?v=3">
+	{% if is_home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=3">{% else %}<link rel="stylesheet" href="{{ '/main.css' | relative_url }}?v=2">{% endif %}
 
 	{%- comment -%} Structured data. The Organization and the app are declared once, on the home pages, and referenced by @id everywhere else. {%- endcomment -%}
 	{%- capture org_id %}{{ '/' | absolute_url }}#org{% endcapture -%}
 	{%- capture app_id %}{{ '/' | absolute_url }}#app{% endcapture -%}
 	{%- capture site_id %}{{ '/' | absolute_url }}#website{% endcapture -%}
 	{% if is_home %}
-	<link rel="preload" as="image" href="{{ '/assets/real/' | append: lang | append: '-light-capture-inbox.webp' | relative_url }}" fetchpriority="high">
+	<link rel="preload" as="image" href="{{ '/assets/real/' | append: lang | append: '-light-budget.webp' | relative_url }}" fetchpriority="high">
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",

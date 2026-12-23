@@ -4,8 +4,9 @@ Marketing site, changelog, and legal pages for [myMoney](https://apps.apple.com/
 Static site built with Jekyll 4 and deployed to Cloudflare Pages.
 
 The site is in English and Vietnamese. The home page is a product-page layout
-(gradient hero with a timed feature switcher, a four-step workflow, accordion
-feature sections, pricing and FAQ) at `/` and `/vi/`. Feature pages and guides
+(hero with three phones, a scroll-driven four-step workflow, a dark
+auto-capture section, a card grid for budget and goals, pricing and FAQ) at `/`
+and `/vi/`. Feature pages and guides
 live under `/auto-capture/`, `/privacy-by-design/`, `/pricing/`, `/guides/` and
 their Vietnamese twins under `/vi/`.
 
@@ -13,6 +14,10 @@ Its screenshots in `assets/real/` are the light raw captures from
 mymoney-mobile's `screenshots/raw/<en|vi>/iphone/light/`, resized to 660px wide
 WebP (`cwebp -q 80 -resize 660 0`). `assets/guide/` holds two crops from the
 app's Shortcuts setup guide.
+
+Body text is Manrope. Headings are Chillax in English, loaded from Fontshare
+because its licence forbids putting the file in a public repository, and
+self-hosted Quicksand in Vietnamese, because Chillax lacks Vietnamese letters.
 
 ## Local development
 
@@ -30,7 +35,7 @@ crawlers (which mostly don't run JavaScript) can read it all.
 | --- | --- |
 | `_data/home/en.yml`, `_data/home/vi.yml` | All home page copy, its `<title>` and description, FAQ (also emitted as FAQPage JSON-LD) and which screenshot each section shows. Same keys in both; bump `last_modified` when you change it |
 | `_layouts/home.html` | The home page markup, rendered from the data above |
-| `assets/js/home.js` | Behaviour only: switcher timer, accordions, store order on Android, remembered language |
+| `assets/js/home.js` | Behaviour only: workflow highlight, store order on Android, remembered language |
 | `assets/css/home.css` | The home page styles |
 | `_pages/*.md`, `_pages/guides/`, `_pages/vi/` | Long-form pages, rendered by `_layouts/page.html` (front matter documented at the top of that file) |
 | `_data/ui.yml` | Header, footer and button strings for the long-form pages, and the home page's footer links, per language |

@@ -27,63 +27,14 @@ store:
   play_small: Get it on
 
 hero:
-  h1: The expense tracker that writes itself down.
+  # The headline, in two parts: the second is set in green on its own line.
+  h1: [The expense tracker that, writes itself down.]
   sub: >-
     myMoney Finance is an automatic expense tracker for iPhone and Android. It
     reads the payment notifications your bank already sends and records each
     transaction for you, with no bank login and no typing.
   note: Free to download · No bank login · Paid version bought once
-  picker_label: Features
-  prev: Previous feature
-  next: Next feature
-  learn_more: Learn more
   screen_alt: "myMoney %s screen"
-
-feats:
-  - icon: bolt
-    col: lime
-    grad: g-lime
-    shot: capture-inbox
-    y: 0.15
-    href: /auto-capture/
-    tag: Auto-capture
-    h: Every payment logged, without typing
-    p: >-
-      Pick your bank and e-wallet apps. Each payment notification becomes a
-      transaction with the amount, place, category and wallet filled in.
-  - icon: gauge
-    col: sky
-    grad: g-sky
-    shot: budget
-    y: 0.06
-    href: "#plan"
-    tag: Budget
-    h: Know what's safe to spend today
-    p: >-
-      Set one monthly budget. myMoney turns it into a daily amount that
-      updates with every payment.
-  - icon: flag
-    col: peach
-    grad: g-peach
-    shot: goals
-    y: 0.06
-    href: "#plan"
-    tag: Goals
-    h: Save for what matters, month by month
-    p: >-
-      Pick a target and a date. myMoney works out how much to put aside each
-      month and reminds you when it's time.
-  - icon: chart
-    col: lilac
-    grad: g-sky
-    shot: report
-    y: 0.07
-    href: "#plan"
-    tag: Reports
-    h: See where the month went
-    p: >-
-      Money kept, savings rate and daily spend, with an overspent month
-      called out in plain words.
 
 flow:
   eyebrow: How it works
@@ -92,142 +43,147 @@ flow:
   cta: Get myMoney free
   methods: [Card, QR code, E-wallet]
   steps:
-    - icon: card
-      methods: true
-      grad: g-sky
+    - shot: methods
       h: Pay
       lead: Use your card, a QR code or an e-wallet, as usual.
       items:
-        - [bell, sky, Your bank app sends its usual notification]
-        - [phone, lime, "Nothing to open, nothing to type"]
-    - icon: bolt
-      shot: capture-inbox
-      y: 0.15
-      grad: g-lime
+        - [bell, Your bank app sends its usual notification]
+        - [phone, "Nothing to open, nothing to type"]
+    - shot: capture-inbox
       h: Capture
       lead: Gemini reads the notification and fills in the transaction.
       items:
-        - [tag, lime, "Amount, place and category"]
-        - [card, sky, The right wallet from the card's last digits]
-        - [ban, peach, Promotions and OTP codes skipped]
-    - icon: inbox
-      shot: capture-inbox
-      y: 0.33
-      grad: g-peach
+        - [tag, "Amount, place and category"]
+        - [card, The right wallet from the card's last digits]
+        - [ban, Promotions and OTP codes skipped]
+    - shot: capture-inbox
+      zoom: true
       h: Review
       lead: "Confirm with one tap, or let it save on its own."
       items:
-        - [inbox, peach, Everything waits in To review]
-        - [check, lime, Edit any field before saving]
-        - [tag, lilac, Keyword rules for categories]
-    - icon: gauge
-      shot: budget
-      y: 0.06
-      grad: g-mint
+        - [inbox, Everything waits in To review]
+        - [check, Edit any field before saving]
+        - [tag, Keyword rules for categories]
+    - shot: budget
       h: Plan
       lead: Your budget and goals update the moment a payment lands.
       items:
-        - [gauge, mint, Safe to spend per day]
-        - [flag, peach, Goals with a monthly amount]
-        - [chart, sky, A report every month]
+        - [gauge, Safe to spend per day]
+        - [flag, Goals with a monthly amount]
+        - [chart, A report every month]
 
-guide_caption: "iPhone: one Shortcuts automation"
-guide_alt: ["Shortcuts automation: When I receive a notification", "Shortcuts action: Capture Notification with myMoney"]
-free_card:
-  label: free auto-captured payments
-  then: Then Bánh Xèo, bought once
+# The dark section. The mock notification matches the capture-inbox screenshot.
+capture:
+  tag: Auto-capture
+  h2: Every payment logged, without typing
+  p: >-
+    Pick your bank and e-wallet apps. Each payment notification becomes a
+    transaction with the amount, place, category and wallet filled in.
+  more: { href: /auto-capture/, text: How auto-capture works }
+  apps:
+    t: Only the apps you pick
+    b: "Notifications from every other app are never read, stored or sent."
+    rows: [[Northwind Bank, true], [PayFlow, true], [Every other app, false]]
+  digits:
+    t: The right wallet, by card digits
+    b: Add the last 3–4 digits of a card and its payments land in that wallet.
+    from: Northwind Bank
+    text: "Northwind Card ••4821: $15.49 to Cloudstream."
+    name: Cloudstream
+    wallet: Credit Card
+    amount: "-$15.49"
+  guide:
+    t: Android and iPhone
+    b: >-
+      Android reads notifications once you allow access. iPhone (iOS 27+)
+      uses one Shortcuts automation, with a step-by-step guide in the app.
+    caption: "iPhone: one Shortcuts automation"
+    alt: ["Shortcuts automation: When I receive a notification", "Shortcuts action: Capture Notification with myMoney"]
+  free:
+    t: Try 3 for free
+    b: Your first 3 captured payments are free. Bánh Xèo reads every one after that.
+    label: free auto-captured payments
+    then: Then Bánh Xèo, bought once
 
-acc:
-  - id: capture
-    icon: bolt
-    col: lime
-    grad: g-lime
-    tag: Auto-capture
-    h: A calmer way to track spending
-    more: { href: /auto-capture/, text: How auto-capture works }
-    items:
-      - icon: bell
-        shot: capture-inbox
-        y: 0.15
-        t: Only the apps you pick
-        b: "Notifications from every other app are never read, stored or sent."
-      - icon: card
-        shot: capture-inbox
-        y: 0.26
-        t: The right wallet, by card digits
-        b: Add the last 3–4 digits of a card and its payments land in that wallet.
-      - icon: phone
-        kind: guide
-        t: Android and iPhone
-        b: >-
-          Android reads notifications once you allow access. iPhone (iOS 27+)
-          uses one Shortcuts automation, with a step-by-step guide in the app.
-      - icon: gift
-        kind: free
-        t: Try 3 for free
-        b: Your first 3 captured payments are free. Bánh Xèo reads every one after that.
-  - id: plan
-    flip: true
-    icon: gauge
-    col: sky
-    grad: g-sky
-    tag: Budget & goals
-    h: Spend with a number in mind
-    more: { href: /guides/safe-to-spend-budget/, text: The safe-to-spend method }
-    items:
-      - icon: gauge
-        shot: budget
-        y: 0.06
-        t: Safe to spend per day
-        b: One monthly budget becomes a daily amount you can keep in your head.
-      - icon: tag
-        shot: budget
-        y: 0.33
-        t: Category budgets
-        b: "Cap food, transport or anything else, and see which one is running hot."
-      - icon: flag
-        shot: goal-detail
-        y: 0.05
-        t: Goals that do the maths
-        b: Pick a target and a date. myMoney sets the monthly amount and reminds you.
-      - icon: wallet
-        shot: wallets
-        y: 0.13
-        t: Every wallet in one place
-        b: "Cash, cards, bank and e-wallets, with net worth on top."
-  - id: privacy
-    priv: true
-    icon: lock
-    col: peach
-    grad: g-peach
-    tag: Privacy
-    h: Your money, your data
-    more: { href: /privacy-by-design/, text: What myMoney reads, and what it never touches }
-    items:
-      - icon: send
-        t: What Gemini sees
-        b: "Only the text of a notification from an app you picked, that app's name, your category names and your wallet's currency."
-      - icon: ban
-        t: No bank login, ever
-        b: myMoney never connects to your bank. It reads what's already on your phone.
-      - icon: phone
-        t: Kept on your phone
-        b: >-
-          Transactions, budgets and goals live on your device. Backups go to
-          your own Google Drive, only if you turn them on.
-    card:
-      - [send, lime, Sent to Gemini, "Notification text, app name, category names, wallet currency"]
-      - [ban, peach, Never read or sent, "Bank login, other apps, your history"]
-      - [phone, sky, Kept on your phone, "Transactions, budgets, goals"]
+# The card grid. Its figures are the ones in the app screenshots in assets/real.
+plan:
+  tag: Budget & goals
+  h2: Spend with a number in mind
+  more: { href: /guides/safe-to-spend-budget/, text: The safe-to-spend method }
+  note: Sample figures from the app.
+  budget:
+    tag: Budget
+    h: Know what's safe to spend today
+    b: >-
+      Set one monthly budget. myMoney turns it into a daily amount that
+      updates with every payment.
+    label: Safe to spend per day
+    value: "$177.08"
+    sub: $531.24 left · 3 days to go
+    pct: 87
+    foot: ["$3,668.76 spent · 87%", Under pace]
+    warn: false
+  report:
+    tag: Reports
+    h: See where the month went
+    b: >-
+      Money kept, savings rate and daily spend, with an overspent month
+      called out in plain words.
+    value: "+$2,771.24"
+    sub: Money kept · savings rate 43%
+  categories:
+    tag: Category budgets
+    b: "Cap food, transport or anything else, and see which one is running hot."
+    # name, spent, note, bar width in %, over budget
+    rows:
+      - [Food, $605.05, Over by $85.05, 100, true]
+      - [Grocery, $316.85, of $480.00, 66, false]
+      - [Transport, $315.82, Over by $95.82, 100, true]
+  goal:
+    tag: Goals
+    h: Save for what matters, month by month
+    b: >-
+      Pick a target and a date. myMoney works out how much to put aside each
+      month and reminds you when it's time.
+    name: Trip to Japan
+    pct: 62
+    sub: "$2,790 of $4,500"
+  wallets:
+    tag: Every wallet in one place
+    b: "Cash, cards, bank and e-wallets, with net worth on top."
+    label: Net worth
+    value: "$15,177.59"
+    rows: [[Everyday, "$1,027.46"], [Cash, $388.55], [PayPal, "$1,632.82"]]
+
+privacy:
+  tag: Privacy
+  h2: Your money, your data
+  more: { href: /privacy-by-design/, text: "What myMoney reads, and what it never touches" }
+  items:
+    - icon: send
+      t: What Gemini sees
+      b: "Only the text of a notification from an app you picked, that app's name, your category names and your wallet's currency."
+    - icon: ban
+      t: No bank login, ever
+      b: myMoney never connects to your bank. It reads what's already on your phone.
+    - icon: phone
+      t: Kept on your phone
+      b: >-
+        Transactions, budgets and goals live on your device. Backups go to
+        your own Google Drive, only if you turn them on.
+  card:
+    - [send, Sent to Gemini, "Notification text, app name, category names, wallet currency"]
+    - [ban, Never read or sent, "Bank login, other apps, your history"]
+    - [phone, Kept on your phone, "Transactions, budgets, goals"]
 
 facts:
   eyebrow: In numbers
   h2: What it adds up to
   items:
-    - [0, g-lime, bank logins needed]
-    - [2, g-sky, taps to log a cash payment by hand]
-    - [3, g-peach, free auto-captures to try it]
-    - [1, g-mint, "payment for Bánh Xèo, no subscription"]
+    - [0, bank logins needed]
+    - [2, taps to log a cash payment by hand]
+    - [3, free auto-captures to try it]
+    - [1, "payment for Bánh Xèo, no subscription"]
 
 pricing:
   eyebrow: Pricing
