@@ -17,3 +17,9 @@
 		<a href="mailto:{{ site.email_address }}">{{ ui.support }}</a>
 	</div>
 </footer>
+<script>
+/* Remember the language picked on this page; assets/js/home.js reads it. */
+document.querySelectorAll('.pageMeta a[hreflang]').forEach(function (a) {
+	a.addEventListener('click', function () { try { localStorage.setItem('mm-lang', a.hreflang); } catch (e) {} });
+});
+</script>

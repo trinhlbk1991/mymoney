@@ -10,4 +10,5 @@ not_found_handling = "404-page"
 # _site is gitignored, so the Cloudflare build container has no site to upload
 # until Jekyll runs. Wrangler executes this before uploading the assets.
 [build]
-command = "bundle exec jekyll build"
+# The check stops the deploy on a broken link; the live site stays as it was.
+command = "bundle exec jekyll build && ruby tool/check.rb"

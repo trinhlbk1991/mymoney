@@ -4,6 +4,7 @@ name: Publish due posts
 on:
   schedule:
     - cron: "23 17 * * *" # 00:23 in Vietnam
+    - cron: "53 1 * * *" # 08:53, the same day, in case GitHub drops the first run
   workflow_dispatch:
 permissions:
   contents: write

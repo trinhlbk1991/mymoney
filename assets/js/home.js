@@ -14,7 +14,7 @@
   try {
     var saved = localStorage.getItem('mm-lang');
     var want = saved || ((navigator.language || '').indexOf('vi') === 0 ? 'vi' : null);
-    if (want && want !== lang && !/[?&]lang=stay/.test(location.search)) {
+    if (want && want !== lang) {
       var target = document.querySelector('.lang a[data-lang="' + want + '"]');
       if (target) { location.replace(target.href + location.search + location.hash); return; }
     }

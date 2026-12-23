@@ -84,8 +84,8 @@ In the Cloudflare dashboard, open the Worker, then **Settings → Build**:
 | Deploy command | `npx wrangler deploy` (the default) |
 | Branch control | `main` |
 
-`wrangler deploy` also runs the Jekyll build itself (`[build]` in
-`wrangler.toml`), so the dashboard's build command is optional: with both, the
+`wrangler deploy` also runs the Jekyll build itself, then `tool/check.rb`, which
+stops the deploy on a broken internal link (`[build]` in `wrangler.toml`), so the dashboard's build command is optional: with both, the
 site is built twice.
 
 Every push to `main` deploys. `.github/workflows/publish-due-posts.yml` pushes an

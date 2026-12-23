@@ -15,7 +15,7 @@ lede: >-
   đó tới AI Gemini của Google để biến thành giao dịch.
 schema: article
 date_published: 2026-11-16
-last_modified: 2026-11-16
+last_modified: 2026-12-23
 related:
   - [/vi/tu-ghi-giao-dich/, Tự ghi giao dịch hoạt động thế nào]
   - [/privacypolicy/, Chính sách bảo mật đầy đủ (tiếng Anh)]
@@ -63,4 +63,4 @@ Tắt Tự ghi trong Cài đặt, hoặc gỡ quyền truy cập thông báo c�
 
 ## Các dịch vụ khác trong ứng dụng
 
-Để minh bạch: myMoney dùng Firebase Analytics và Crashlytics để hiểu cách ứng dụng được dùng và sửa lỗi, Firebase Authentication nếu bạn đăng nhập, và Google AdMob để hiện quảng cáo ở bản miễn phí. [Chính sách bảo mật](/privacypolicy/) liệt kê từng dịch vụ kèm liên kết tới chính sách của họ.
+Để minh bạch: myMoney dùng Firebase Analytics và Crashlytics để hiểu cách ứng dụng được dùng và sửa lỗi, Firebase Authentication nếu bạn đăng nhập, RevenueCat để xử lý việc mua Bánh Xèo, và Google AdMob để hiện quảng cáo ở bản miễn phí. [Chính sách bảo mật](/privacypolicy/) liệt kê từng dịch vụ kèm liên kết tới chính sách của họ.

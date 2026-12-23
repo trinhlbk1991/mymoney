@@ -3,7 +3,7 @@
 # by _layouts/home.html, so crawlers see every word without running JS.
 
 lang: en
-last_modified: 2026-12-22 # bump when the home page copy changes; feeds the sitemap
+last_modified: 2026-12-23 # bump when the home page copy changes; feeds the sitemap
 url: /
 # <title>. Leads with the words people search for.
 seo_title: "myMoney: AI Expense Tracker That Logs Payments for You"
@@ -279,8 +279,8 @@ faq:
         only from the apps you pick.
     - q: What if it gets a payment wrong?
       a: >-
-        Every field stays editable. If you'd rather check first, turn on review
-        and each capture waits in To review until you confirm it. You can also
+        Every field stays editable. By default, each capture waits in To review
+        until you confirm it, or you can let captures save on their own. You can also
         tie keywords to a category so a merchant always lands in the same place.
     - q: What happens after the 3 free captures?
       a: >-

@@ -10,7 +10,7 @@
   --card: #FFFFFF;
   --ink: #0F2E22;
   --ink-2: #44604F;
-  --ink-3: #74897F;
+  --ink-3: #5A6F65;
   --rule: #E4E7E1;
   --green: #12804A;
   --lime: #C8F382;
@@ -160,8 +160,8 @@ button { font: inherit; color: inherit; }
 .featLeft h2 { font-size: clamp(30px, 3.8vw, 44px); letter-spacing: -0.04em; padding-bottom: 26px; border-bottom: 1px solid var(--rule); }
 .acc { list-style: none; margin: 0; padding: 0; }
 .acc li { border-bottom: 1px solid var(--rule); }
-.accBtn { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 22px minmax(0, 1fr) 28px; gap: 4px 12px; align-items: start; padding: 22px 0; opacity: .38; transition: opacity .25s; }
-.accBtn:hover { opacity: .7; }
+.accBtn { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 22px minmax(0, 1fr) 28px; gap: 4px 12px; align-items: start; padding: 22px 0; opacity: .7; transition: opacity .25s; }
+.accBtn:hover { opacity: .85; }
 .accBtn[aria-expanded="true"] { opacity: 1; cursor: default; }
 .accBtn:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
 .accBtn svg.ic { width: 20px; height: 20px; margin-top: 2px; }
@@ -187,7 +187,7 @@ button { font: inherit; color: inherit; }
 /* privacy tile: a plain statement card */
 .featTile.priv { align-items: center; padding: 24px; }
 .privCard { width: min(380px, 90%); background: var(--card); border-radius: 22px; box-shadow: var(--shadow-lg); padding: 10px; }
-.privRow { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 12px; align-items: center; padding: 14px; border-radius: 14px; transition: background .25s, opacity .25s; opacity: .45; }
+.privRow { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 12px; align-items: center; padding: 14px; border-radius: 14px; transition: background .25s, opacity .25s; opacity: .85; }
 .privRow.on { background: var(--panel); opacity: 1; }
 .privRow i { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; }
 .privRow i svg { width: 18px; height: 18px; }

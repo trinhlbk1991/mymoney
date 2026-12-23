@@ -1,11 +1,13 @@
-# Checks the posts and the built site. Run after a build that includes
-# future-dated posts:
+# Checks the posts and the built site. Every deploy runs it (wrangler.toml).
+# On pull requests it runs after a build that includes future-dated posts:
 #   bundle exec jekyll build --future && ruby tool/check.rb
 # Fails when a post has no valid lang (it would be missing from the blog list
 # and the feed) or an internal link or image points at nothing.
 require "yaml"
 require "date"
 require "cgi"
+
+Encoding.default_external = "UTF-8" # build containers may have no locale set
 
 site = ARGV[0] || "_site"
 abort "#{site} has no index.html: build the site first" unless File.file?("#{site}/index.html")

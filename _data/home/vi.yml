@@ -1,7 +1,7 @@
 # Vietnamese copy for /vi/. Same keys as _data/home/en.yml.
 
 lang: vi
-last_modified: 2026-12-22 # bump when the home page copy changes; feeds the sitemap
+last_modified: 2026-12-23 # bump when the home page copy changes; feeds the sitemap
 url: /vi/
 seo_title: "myMoney: App quản lý chi tiêu tự ghi giao dịch bằng AI"
 description: >-
@@ -276,9 +276,9 @@ faq:
         chỉ từ những ứng dụng bạn chọn.
     - q: Nếu ứng dụng ghi sai thì sao?
       a: >-
-        Bạn sửa được mọi thông tin. Nếu muốn kiểm tra trước, hãy bật chế độ
-        duyệt: mỗi giao dịch sẽ nằm trong mục Cần xem lại cho đến khi bạn xác
-        nhận. Bạn cũng có thể gắn từ khóa với danh mục để một nơi chi luôn vào
+        Bạn sửa được mọi thông tin. Mặc định, mỗi giao dịch chờ trong mục
+        Cần xem lại cho đến khi bạn xác nhận, hoặc bạn có thể để ứng dụng tự
+        lưu. Bạn cũng có thể gắn từ khóa với danh mục để một nơi chi luôn vào
         đúng chỗ.
     - q: Hết 3 giao dịch tự ghi miễn phí thì sao?
       a: >-

@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Privacy Policy
-eyebrow: Last updated 22 December 2026
+eyebrow: Last updated 23 December 2026
 description: How myMoney handles your data — what stays on your device, what third-party services see, and how to delete everything.
-last_modified: 2026-12-22
+last_modified: 2026-12-23
 ---
 
 Trinh Le built the myMoney app. This Service is provided by Trinh Le and is intended for use as is. This page informs you of the policies regarding the collection, use, and disclosure of Personal Information for anyone who uses the Service.
@@ -28,7 +28,7 @@ The app does use third-party services that may collect information used to ident
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 *   [Firebase Authentication](https://firebase.google.com/support/privacy/)
 *   [Firebase AI Logic and the Gemini API](https://ai.google.dev/gemini-api/terms) (only if you turn on reading transactions from notifications)
-*   [Facebook](https://www.facebook.com/about/privacy/update/printable)
+*   [RevenueCat](https://www.revenuecat.com/privacy) (handles the in-app purchase and checks whether you have bought it)
 
 ## Reading transactions from notifications
 
@@ -89,7 +89,7 @@ You can delete your account and all associated data from inside the app at any t
 
 This Privacy Policy may be updated from time to time. You are advised to review this page periodically for any changes. You will be notified of any changes by the new Privacy Policy being posted on this page.
 
-This policy is effective as of 22 December 2026.
+This policy is effective as of 23 December 2026.
 
 ## Contact
 
