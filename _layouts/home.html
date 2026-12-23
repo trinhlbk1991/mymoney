@@ -46,7 +46,7 @@
       {%- assign alt = t.hero.screen_alt | replace: '%s', t.plan.report.tag %}
       {% include screen.html n='report' cls='fanR' lang=t.lang alt=alt %}
       {%- assign alt = t.hero.screen_alt | replace: '%s', t.plan.budget.tag %}
-      {% include screen.html n='budget' cls='fanC' lang=t.lang alt=alt %}
+      {% include screen.html n='budget' lang=t.lang alt=alt %}
     </div>
   </section>
 
@@ -58,7 +58,7 @@
         <p>{{ t.flow.p }}</p>
         <a class="btn" href="#get">{{ t.flow.cta }}</a>
       </div>
-      {%- comment -%} On wide screens every .flowVis shares one sticky grid cell and home.js shows the current step's; on phones each sits under its step. {%- endcomment -%}
+      {%- comment -%} On wide screens home.js puts every .flowVis in one sticky grid cell and shows the current step's; without JS each sits beside its step, and on phones under it. {%- endcomment -%}
       <div class="flow" id="flow">
         {%- for s in t.flow.steps %}
         <div class="step">

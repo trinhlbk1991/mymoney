@@ -2,20 +2,12 @@
 /* Layout: a floating pill header, a centred hero over a fan of three phones, a
    workflow whose sticky phone follows the current step, one dark section for
    auto-capture, a card grid for budget and goals, then privacy, facts, pricing,
-   FAQ and a closing panel. Thin rounded headlines (--display is in fonts.css),
+   FAQ and a closing panel. Thin rounded headlines (--display and the shared colours are in fonts.css),
    white cards, one green accent. Light only. */
 :root {
   color-scheme: light;
   --bg: #FFFFFF;
   --band: #F3F7F3;
-  --card: #FFFFFF;
-  --ink: #0C1F17;
-  --ink-2: #44564D;
-  --ink-3: #56685F;
-  --rule: #E1E8E2;
-  --green: #12804A;
-  --green-2: #0C5E36;
-  --tint: #E3F3E8;
   --lime: #C8F382;
   --red: #B93A2B;
   --shadow: 0 1px 2px rgba(12,31,23,.04), 0 14px 36px -20px rgba(12,31,23,.18);
@@ -119,12 +111,12 @@ svg { flex: none; }
 @media (min-width: 861px) {
   .flow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); column-gap: 80px; }
   .step { display: contents; }
-  .stepText { grid-column: 1; padding-block: 10vh; border-top: 1px solid var(--rule); transition: opacity .35s; }
+  .stepText { grid-column: 1; padding-block: 10vh; border-top: 1px solid var(--rule); }
   .step:first-child .stepText { border-top: 0; }
   .step:last-child .stepText { min-height: min(600px, 100vh - 130px); } /* as tall as .flowVis, so it stays put to the end */
-  .flowVis { grid-column: 2; grid-row: 1 / span 4; align-self: start; position: sticky; top: max(96px, 50vh - 280px); height: min(600px, 100vh - 130px); padding-top: 44px; transition: opacity .35s; }
+  .flowVis { grid-column: 2; align-self: start; height: min(600px, 100vh - 130px); padding-top: 44px; transition: opacity .35s; }
   .flowVis:has(.methods) { padding-top: 0; }
-  .live .step:not(.on) .stepText { opacity: .45; }
+  .live .flowVis { grid-row: 1 / span 4; position: sticky; top: max(96px, 50vh - 280px); }
   .live .step:not(.on) .flowVis { opacity: 0; }
 }
 @media (max-width: 860px) {

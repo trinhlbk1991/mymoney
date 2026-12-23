@@ -76,9 +76,10 @@
 	<link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/manrope-latin.woff2' | relative_url }}" crossorigin>
 	{% if lang == 'vi' %}<link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/quicksand-vietnamese.woff2' | relative_url }}" crossorigin>
 	{% else %}<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-	<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@1&amp;display=swap">
-	{% endif %}<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}?v=3">
-	{% if is_home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=3">{% else %}<link rel="stylesheet" href="{{ '/main.css' | relative_url }}?v=2">{% endif %}
+	{% comment %} Loaded as a print stylesheet, then switched on: a slow Fontshare must not hold up the page or the /get/ redirect. {% endcomment %}<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@1&amp;display=swap" media="print" onload="this.media='all'">
+	<noscript><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@1&amp;display=swap"></noscript>
+	{% endif %}<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}?v=4">
+	{% if is_home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=4">{% else %}<link rel="stylesheet" href="{{ '/main.css' | relative_url }}?v=3">{% endif %}
 
 	{%- comment -%} Structured data. The Organization and the app are declared once, on the home pages, and referenced by @id everywhere else. {%- endcomment -%}
 	{%- capture org_id %}{{ '/' | absolute_url }}#org{% endcapture -%}

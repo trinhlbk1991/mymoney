@@ -37,6 +37,7 @@ crawlers (which mostly don't run JavaScript) can read it all.
 | `_layouts/home.html` | The home page markup, rendered from the data above |
 | `assets/js/home.js` | Behaviour only: workflow highlight, store order on Android, remembered language |
 | `assets/css/home.css` | The home page styles |
+| `assets/css/fonts.css` | Fonts, and the colours every page shares |
 | `_pages/*.md`, `_pages/guides/`, `_pages/vi/` | Long-form pages, rendered by `_layouts/page.html` (front matter documented at the top of that file) |
 | `_data/ui.yml` | Header, footer and button strings for the long-form pages, and the home page's footer links, per language |
 | `_config.yml` | Domain, store links, the one-sentence positioning, structured-data facts (`feature_list`, `org_same_as`) |
