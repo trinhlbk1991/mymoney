@@ -64,10 +64,12 @@
     window.dataLayer = window.dataLayer || [];
     gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
     // `set`, and before `js`: Google's tag sends its page_view as soon as it
-    // sees `js` and ignores what a `config` call carries.
+    // sees `js` and ignores what a `config` call carries. That page_view lacks
+    // page_type and page_language, so it is off and we send our own below.
     gtag('set', {
       page_type: page,
       page_language: lang,
+      send_page_view: false,
       allow_google_signals: false,
       allow_ad_personalization_signals: false,
       // This site only, not the rest of icedtealabs.com, for 13 months.
@@ -76,6 +78,7 @@
     });
     gtag('js', new Date());
     gtag('config', GA);
+    track('page_view');
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;

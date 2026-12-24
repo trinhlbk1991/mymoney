@@ -81,7 +81,7 @@
 	{% endif %}<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}?v=4">
 	{% if is_home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=4">{% else %}<link rel="stylesheet" href="{{ '/main.css' | relative_url }}?v=4">{% endif %}
 
-	<script defer src="{{ '/assets/js/analytics.js' | relative_url }}?v=1"></script>
+	<script defer src="{{ '/assets/js/analytics.js' | relative_url }}?v=2"></script>
 
 	{%- comment -%} Structured data. The Organization and the app are declared once, on the home pages, and referenced by @id everywhere else. {%- endcomment -%}
 	{%- capture org_id %}{{ '/' | absolute_url }}#org{% endcapture -%}

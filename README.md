@@ -92,7 +92,7 @@ there is one. Ad features are off.
 
 **Events and parameters.** Every event carries `page_type` (`home`, `feature`,
 `guide`, `blog`, `pricing`, `legal`, `get`, `other`) and `page_language` (`en`,
-`vi`). Besides GA's own `page_view`, the one event is `store_click`, with
+`vi`). Besides `page_view`, the one event is `store_click`, with
 `detail` (`ios`, `android`) and `placement` (the button's campaign place, such as
 `hero` or `blog`; `header` for the home page's "Get app" on phones). Tag a new
 store link with `data-track`, `data-detail` and `data-placement`. A new top-level

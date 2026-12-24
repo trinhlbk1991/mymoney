@@ -58,6 +58,7 @@ async function load({ url = '/', country = 'US', local = storage(), lang = 'en',
   };
 }
 
+const VIEW = ['page_view', { page_type: 'home', page_language: 'en' }];
 const CLICK = ['store_click', { page_type: 'home', page_language: 'en', detail: 'ios', placement: 'hero' }];
 
 test('outside the consent countries GA loads without asking', async () => {
@@ -78,7 +79,7 @@ test('accept loads GA and sends what waited; decline drops it', async () => {
   const yes = await load({ country: 'DE' });
   await yes.click();
   yes.buttons[1].onclick();
-  assert.deepEqual([yes.google(), yes.events(), yes.local.getItem('ga')], [true, [CLICK], 'yes']);
+  assert.deepEqual([yes.google(), yes.events(), yes.local.getItem('ga')], [true, [VIEW, CLICK], 'yes']);
   const no = await load({ country: 'DE' });
   await no.click();
   no.buttons[0].onclick();
@@ -114,9 +115,9 @@ test('unusable storage still counts', async () => {
 
 test('settings go before js, which starts the tag, with ad features off', async () => {
   const view = await load();
-  assert.deepEqual(view.commands(), ['consent', 'set', 'js', 'config']);
+  assert.deepEqual(view.commands(), ['consent', 'set', 'js', 'config', 'event']);
   assert.deepEqual({ ...view.settings() }, {
-    page_type: 'home', page_language: 'en', allow_google_signals: false, allow_ad_personalization_signals: false,
+    page_type: 'home', page_language: 'en', send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
     cookie_domain: 'mymoney.test', cookie_expires: 395 * 86400,
   });
 });
@@ -143,11 +144,11 @@ test('page types and language', async () => {
   assert.equal((await load({ url: '/vi/', lang: 'vi' })).settings().page_language, 'vi');
 });
 
-test('store clicks carry page, detail and placement', async () => {
+test('page views and store clicks carry page, detail and placement', async () => {
   const view = await load();
   await view.click();
   await view.emit('click', { target: { closest: () => null } });
-  assert.deepEqual(view.events(), [CLICK]);
+  assert.deepEqual(view.events(), [VIEW, CLICK]);
 });
 
 test('a prerendered page counts once it is shown', async () => {
