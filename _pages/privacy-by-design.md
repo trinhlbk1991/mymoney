@@ -15,7 +15,7 @@ lede: >-
   text to Google's Gemini AI to turn it into a transaction.
 schema: article
 date_published: 2026-11-16
-last_modified: 2026-12-23
+last_modified: 2026-12-24
 related:
   - [/auto-capture/, How auto-capture works]
   - [/privacypolicy/, The full privacy policy]
@@ -63,4 +63,4 @@ Turn auto-capture off in Settings, or remove myMoney's notification access in An
 
 ## Other services in the app
 
-To be complete: myMoney uses Firebase Analytics and Crashlytics to understand usage and fix crashes, Firebase Authentication if you sign in, RevenueCat to handle the Bánh Xèo purchase, and Google AdMob to show ads in the free version. The [privacy policy](/privacypolicy/) lists each one with links to their own policies.
+To be complete: myMoney uses Firebase Analytics and Crashlytics to understand usage and fix crashes, Firebase Authentication if you sign in, RevenueCat to handle the Bánh Xèo purchase, and Google AdMob to show ads in the free version. The [privacy policy](/privacypolicy/) lists each one with links to their own policies. This website, separately from the app, uses Google Analytics to measure visits and store button clicks; [here is what it collects and how to turn it off](/privacypolicy/#website).

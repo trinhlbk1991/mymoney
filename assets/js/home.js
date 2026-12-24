@@ -44,5 +44,6 @@
   document.querySelectorAll('[data-store-link]').forEach(function (a) {
     if (!first) return;
     a.href = first.href; a.target = '_blank'; a.rel = 'noopener';
+    a.dataset.track = 'store_click'; a.dataset.detail = os; a.dataset.placement = 'header';
   });
 })();

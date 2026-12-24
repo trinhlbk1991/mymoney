@@ -16,3 +16,4 @@ jobs:
           bundler-cache: true
       - run: bundle exec jekyll build --future
       - run: ruby tool/check.rb
+      - run: node --test tool/analytics.test.mjs

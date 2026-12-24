@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Privacy Policy
-eyebrow: Last updated 23 December 2026
+eyebrow: Last updated 24 December 2026
 description: How myMoney handles your data — what stays on your device, what third-party services see, and how to delete everything.
-last_modified: 2026-12-23
+last_modified: 2026-12-24
 ---
 
 Trinh Le built the myMoney app. This Service is provided by Trinh Le and is intended for use as is. This page informs you of the policies regarding the collection, use, and disclosure of Personal Information for anyone who uses the Service.
@@ -56,7 +56,17 @@ Whenever you use the Service, in the case of an error in the app, data and infor
 
 Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
 
-This Service does not use cookies explicitly. However, the app may use third-party code and libraries that use cookies to collect information and improve their services. You have the option to either accept or refuse these cookies and to know when a cookie is being sent to your device. If you choose to refuse cookies, you may not be able to use some portions of this Service.
+The website uses Google Analytics cookies, described in [This website](#website). The app does not use cookies explicitly. However, the app may use third-party code and libraries that use cookies to collect information and improve their services. You have the option to either accept or refuse these cookies and to know when a cookie is being sent to your device. If you choose to refuse cookies, you may not be able to use some portions of this Service.
+
+## This website {#website}
+
+The website mymoney.icedtealabs.com uses Google Analytics 4 to measure visits and clicks on the App Store and Google Play buttons, so we can see which pages help people.
+
+Google Analytics sets cookies (`_ga` and names starting with `_ga_`, kept for up to 13 months) holding a random identifier, so it can tell a new visit from a returning one. Google receives the pages you open, the site or campaign that brought you, your approximate location, your device and browser, and your clicks on the store buttons. Advertising features are turned off.
+
+If you visit from the European Economic Area, the United Kingdom or Switzerland, or your country can't be determined, we ask first, and nothing loads from Google Analytics unless you accept. You can turn it off or back on with the button below. Your choice is remembered in your browser, and your browser's Global Privacy Control signal is treated as a no until you choose.
+
+<button type="button" data-ga-switch hidden></button>
 
 ## Service providers
 
@@ -89,7 +99,7 @@ You can delete your account and all associated data from inside the app at any t
 
 This Privacy Policy may be updated from time to time. You are advised to review this page periodically for any changes. You will be notified of any changes by the new Privacy Policy being posted on this page.
 
-This policy is effective as of 23 December 2026.
+This policy is effective as of 24 December 2026.
 
 ## Contact
 

@@ -15,7 +15,7 @@ lede: >-
   đó tới AI Gemini của Google để biến thành giao dịch.
 schema: article
 date_published: 2026-11-16
-last_modified: 2026-12-23
+last_modified: 2026-12-24
 related:
   - [/vi/tu-ghi-giao-dich/, Tự ghi giao dịch hoạt động thế nào]
   - [/privacypolicy/, Chính sách bảo mật đầy đủ (tiếng Anh)]
@@ -64,3 +64,13 @@ Tắt Tự ghi trong Cài đặt, hoặc gỡ quyền truy cập thông báo c�
 ## Các dịch vụ khác trong ứng dụng
 
 Để minh bạch: myMoney dùng Firebase Analytics và Crashlytics để hiểu cách ứng dụng được dùng và sửa lỗi, Firebase Authentication nếu bạn đăng nhập, RevenueCat để xử lý việc mua Bánh Xèo, và Google AdMob để hiện quảng cáo ở bản miễn phí. [Chính sách bảo mật](/privacypolicy/) liệt kê từng dịch vụ kèm liên kết tới chính sách của họ.
+
+## Trang web này {#website}
+
+Trang web mymoney.icedtealabs.com (khác với ứng dụng) dùng Google Analytics 4 để đo lượt truy cập và lượt bấm vào nút App Store, Google Play, nhằm biết trang nào có ích cho mọi người.
+
+Google Analytics đặt cookie (`_ga` và các tên bắt đầu bằng `_ga_`, lưu tối đa 13 tháng) chứa một mã ngẫu nhiên, để phân biệt lượt truy cập mới với lượt quay lại. Google nhận được các trang bạn mở, trang web hoặc chiến dịch đã đưa bạn tới, vị trí gần đúng, thiết bị và trình duyệt, cùng lượt bấm vào nút cửa hàng. Các tính năng quảng cáo được tắt.
+
+Nếu bạn truy cập từ Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, hoặc không xác định được quốc gia, chúng tôi sẽ hỏi trước, và không tải gì từ Google Analytics nếu bạn chưa đồng ý. Bạn có thể tắt hoặc bật lại bằng nút bên dưới. Lựa chọn của bạn được lưu trong trình duyệt, và tín hiệu Global Privacy Control của trình duyệt được coi là từ chối cho đến khi bạn tự chọn.
+
+<button type="button" data-ga-switch hidden></button>

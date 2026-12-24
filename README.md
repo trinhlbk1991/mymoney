@@ -75,6 +75,35 @@ rendered from `tool/social-card.html`; after editing that file run
 
 The long-form pages are styled by `main.scss`, compiled by Jekyll to `/main.css`; the home page uses `assets/css/home.css`.
 
+## Analytics
+
+`assets/js/analytics.js`, loaded on every page from `_includes/head.html`, runs
+Google Analytics 4 (property `151477014`). The measurement ID is `GA` at the top
+of that file. The `#website` section of `/privacypolicy/` and
+`/vi/quyen-rieng-tu/` describes it, so update both when it changes. Nothing is
+sent from `localhost`.
+
+**Consent.** Visitors in the EEA, UK and Switzerland (`ASK`, matched against
+`loc` in Cloudflare's `/cdn-cgi/trace`), or whose country can't be read, see a
+banner, and nothing loads from Google until they accept. Elsewhere GA loads
+straight away. `localStorage` `ga` (`yes`/`no`) keeps the choice, the button on
+the privacy pages changes it, and Global Privacy Control counts as a no until
+there is one. Ad features are off.
+
+**Events and parameters.** Every event carries `page_type` (`home`, `feature`,
+`guide`, `blog`, `pricing`, `legal`, `get`, `other`) and `page_language` (`en`,
+`vi`). Besides GA's own `page_view`, the one event is `store_click`, with
+`detail` (`ios`, `android`) and `placement` (the button's campaign place, such as
+`hero` or `blog`; `header` for the home page's "Get app" on phones). Tag a new
+store link with `data-track`, `data-detail` and `data-placement`. A new top-level
+page needs its `page_type` in `TYPES`. In GA, register `page_type`,
+`page_language`, `detail` and `placement` as event-scoped custom dimensions and
+mark `store_click` as a key event.
+
+```sh
+node --test tool/analytics.test.mjs
+```
+
 ## Deploying to Cloudflare
 
 The site deploys as an **assets-only Worker**: Jekyll builds `_site`, and
