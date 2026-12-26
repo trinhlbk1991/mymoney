@@ -14,9 +14,10 @@ ios_app_id: 6475389461
 appstore_link: https://apps.apple.com/app/id6475389461
 playstore_link: https://play.google.com/store/apps/details?id=com.icedtealabs.mymoney
 # App Store Connect → Analytics → Campaigns gives a provider token (pt). Once it
-# is set here, every App Store button carries a campaign token (ct) such as
-# web-en-hero, so you can see which page and button sent each install. Google
-# Play buttons already carry utm_ referrer tags.
+# is set here, every App Store link carries the campaign token (ct) web-en or
+# web-vi. Apple hides a campaign until 5 people install from it, so the button
+# is not in the name; GA's store_click has it. Google Play links carry utm_
+# referrer tags, which do name the button.
 appstore_provider_token: 126828956
 
 # The app's own launcher icon, from mymoney-mobile's assets/ic_launcher.png,

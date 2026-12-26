@@ -10,7 +10,7 @@ last_modified: 2026-09-12
 
 myMoney by Iced Tea Labs, distributed on the Google Play Store.
 
-[{{ site.playstore_link }}]({{ site.playstore_link }}){: data-track="store_click" data-detail="android" data-placement="deleteaccount"}
+[{{ site.playstore_link }}]({{ site.playstore_link }}&referrer=utm_source%3Dwebsite%26utm_medium%3Dwebsite%26utm_campaign%3Dweb-en-deleteaccount){: data-track="store_click" data-detail="android" data-placement="deleteaccount"}
 
 ## How to delete myMoney's account from the app
 

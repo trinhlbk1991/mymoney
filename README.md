@@ -61,10 +61,12 @@ closing section (`assets/qr-get.svg`) points there.
   translation. `robots.txt` allows every crawler and names the AI ones.
 - `llms.txt` is a plain summary of the app for AI assistants. Keep its facts in
   step with the app.
-- Store buttons carry the campaign `web-<lang>-<place>` (such as `web-vi-hero` or
-  `web-en-blog`, cut at Apple's 30 characters): `utm_campaign` on Google Play,
-  `ct` on the App Store with the `appstore_provider_token` from `_config.yml`. The
-  QR code's `/get/` page keeps the tag when it redirects.
+- Google Play links carry `utm_campaign=web-<lang>-<place>` (such as `web-vi-hero`
+  or `web-en-blog`, cut at 30 characters) with `utm_medium=website`. App Store
+  links and the Smart App Banner carry only `ct=web-<lang>`, with the
+  `appstore_provider_token` from `_config.yml`, because App Store Connect hides a
+  campaign until 5 people install from it. The QR code's `/get/` page keeps the
+  tags when it redirects.
 - `_redirects` sends the removed `/habita/` pages home.
 - The plan behind all this is in `docs/seo-visibility-plan.md` (not published).
 

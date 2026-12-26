@@ -70,7 +70,7 @@
 	<meta name="twitter:image:alt" content="{{ share_image_alt | escape }}">
 
 	{% if site.enable_smart_app_banner %}
-	<meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}{% if site.appstore_provider_token %}, affiliate-data=pt={{ site.appstore_provider_token }}&amp;ct=web-{{ lang }}-banner&amp;mt=8{% endif %}">
+	<meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}{% if site.appstore_provider_token %}, affiliate-data=pt={{ site.appstore_provider_token }}&amp;ct=web-{{ lang }}&amp;mt=8{% endif %}">
 	{% endif %}
 
 	<link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/manrope-latin.woff2' | relative_url }}" crossorigin>
